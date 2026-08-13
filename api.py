@@ -34,13 +34,14 @@ app = FastAPI(
     version="2.0.0",
 )
 
-# CORS for local development (Next.js dev server on port 3000)
+# CORS — allow all origins (Vercel frontend → Render backend)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000", "*"],
-    allow_credentials=True,
+    allow_origins=["*"],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=["Content-Disposition"],
 )
 
 # Directory for temporary processing files

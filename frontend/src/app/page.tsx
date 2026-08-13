@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useCallback } from "react";
+import { useState, useRef, useCallback, useEffect } from "react";
 
 // ---------------------------------------------------------------------------
 // Types
@@ -32,14 +32,30 @@ interface RedactionResult {
 type AppState = "idle" | "uploading" | "processing" | "done" | "error";
 
 // ---------------------------------------------------------------------------
-// API base URL
+// API base URL — resolved at runtime to avoid silent build-time failures
 // ---------------------------------------------------------------------------
 
-const API_BASE =
-  process.env.NEXT_PUBLIC_API_URL ||
-  (typeof window !== "undefined" && window.location.port === "3000"
-    ? "http://localhost:8000"
-    : "");
+function getApiBase(): string {
+  // 1. Build-time env var (set on Vercel before build)
+  const envUrl = process.env.NEXT_PUBLIC_API_URL;
+  if (envUrl) {
+    return envUrl.replace(/\/$/, "");
+  }
+  // 2. Runtime override via window global (injected via script tag)
+  if (typeof window !== "undefined") {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const win = window as any;
+    if (win.__API_URL__) {
+      return String(win.__API_URL__).replace(/\/$/, "");
+    }
+  }
+  // 3. Local dev detection
+  if (typeof window !== "undefined" && window.location.port === "3000") {
+    return "http://localhost:8000";
+  }
+  // 4. Same-origin fallback (only works when backend is co-located)
+  return "";
+}
 
 // ---------------------------------------------------------------------------
 // Page Component
@@ -52,7 +68,22 @@ export default function Home() {
   const [dragOver, setDragOver] = useState(false);
   const [result, setResult] = useState<RedactionResult | null>(null);
   const [error, setError] = useState<string>("");
+  const [apiUrl, setApiUrl] = useState<string>("");
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  // Resolve API URL on mount (client-side only)
+  useEffect(() => {
+    const base = getApiBase();
+    setApiUrl(base);
+    if (!base) {
+      console.warn(
+        "[PII Tool] No API URL configured. Set NEXT_PUBLIC_API_URL env var on Vercel, " +
+          "or inject window.__API_URL__ at runtime."
+      );
+    } else {
+      console.log(`[PII Tool] API URL: ${base}`);
+    }
+  }, []);
 
   // ---- File handling ----
   const handleFile = useCallback((f: File) => {
@@ -96,14 +127,17 @@ export default function Home() {
       formData.append("file", file);
       formData.append("mode", mode);
 
-      const res = await fetch(`${API_BASE}/api/redact`, {
+      const res = await fetch(`${apiUrl}/api/redact`, {
         method: "POST",
         body: formData,
       });
 
       if (!res.ok) {
-        const errData = await res.json();
-        throw new Error(errData.detail || "Server error");
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(
+          (errData as Record<string, string>).detail ||
+            `Server error (${res.status})`
+        );
       }
 
       const data: RedactionResult = await res.json();
@@ -293,14 +327,14 @@ export default function Home() {
             </h3>
             <div className="flex flex-wrap gap-3">
               <a
-                href={`${API_BASE}${result.downloads.redacted}`}
+                href={`${apiUrl}${result.downloads.redacted}`}
                 className="btn-download"
                 download
               >
                 📥 Redacted Document
               </a>
               <a
-                href={`${API_BASE}${result.downloads.entity_map}`}
+                href={`${apiUrl}${result.downloads.entity_map}`}
                 className="btn-download"
                 download
               >
