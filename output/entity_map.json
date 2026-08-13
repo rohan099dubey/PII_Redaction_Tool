@@ -9,3804 +9,2199 @@
     "original": "U28129PN1979PLC141032",
     "replacement": "U28289MJ9935EVB329258"
   },
-  "the book running lead managers": {
-    "type": "ORGANIZATION",
-    "original": "the Book Running Lead Managers",
-    "replacement": "Wagner Inc"
-  },
-  "anchor investors": {
-    "type": "ORGANIZATION",
-    "original": "Anchor Investors",
-    "replacement": "Gonzalez, Santos and Gardner"
-  },
-  "the sebi icdr regulations": {
-    "type": "ORGANIZATION",
-    "original": "the SEBI ICDR Regulations",
-    "replacement": "Cole LLC"
-  },
-  "upi": {
-    "type": "ORGANIZATION",
-    "original": "UPI",
-    "replacement": "Blake and Sons"
-  },
   "the registrar of companies": {
     "type": "ORGANIZATION",
     "original": "the Registrar of Companies",
-    "replacement": "Henderson, Ramirez and Lewis"
+    "replacement": "Wagner Inc"
   },
   "maharashtra": {
     "type": "ORGANIZATION",
     "original": "Maharashtra",
-    "replacement": "Garcia-James"
+    "replacement": "Gonzalez, Santos and Gardner"
   },
   "bombay": {
     "type": "LOCATION",
     "original": "Bombay",
-    "replacement": "407 Teresa Lane Apt. 849, Barbaraland, AZ 87174"
-  },
-  "board": {
-    "type": "ORGANIZATION",
-    "original": "Board",
-    "replacement": "Mejia Inc"
+    "replacement": "26542 Susan Junction Apt. 161, Melanieview, AS 06196"
   },
   "registrar of companies maharashtra": {
     "type": "ORGANIZATION",
     "original": "Registrar of Companies Maharashtra",
-    "replacement": "Delacruz Group"
+    "replacement": "Stevens, Martinez and Nielsen"
   },
   "the registrar of companies,": {
     "type": "ORGANIZATION",
     "original": "the Registrar of Companies,",
-    "replacement": "Chavez-Flowers"
+    "replacement": "Arnold Ltd"
   },
   "central processing centre": {
     "type": "ORGANIZATION",
     "original": "Central Processing Centre",
-    "replacement": "Wood and Sons"
-  },
-  "village birdewadi": {
-    "type": "LOCATION",
-    "original": "Village Birdewadi",
-    "replacement": "283 Steven Groves, Lake Mark, WI 07832"
-  },
-  "chakan taluka - khed": {
-    "type": "PERSON",
-    "original": "Chakan Taluka - Khed",
-    "replacement": "Andrew Stewart"
+    "replacement": "Mcclure, Ward and Lee"
   },
   "pune": {
     "type": "LOCATION",
     "original": "Pune",
-    "replacement": "537 Wilkerson Row, Thomasberg, IA 98148"
-  },
-  "india": {
-    "type": "LOCATION",
-    "original": "India",
-    "replacement": "969 Cox Dam Suite 101, Lake Ernest, TX 55834"
+    "replacement": "1316 Chavez Village, Franciscostad, IL 88342"
   },
   "montreal business centre": {
     "type": "ORGANIZATION",
     "original": "Montreal Business Centre",
-    "replacement": "Brown, James and Ferrell"
+    "replacement": "Miles-Sutton"
   },
   "off pallod farms": {
     "type": "ORGANIZATION",
     "original": "Off Pallod Farms",
-    "replacement": "King, Tran and Dunlap"
+    "replacement": "Lynch and Sons"
   },
-  "baner": {
+  "baner, pune": {
     "type": "LOCATION",
-    "original": "Baner",
-    "replacement": "845 Kelly Estate, Smithview, NY 23917"
-  },
-  "+ 91 20 4505 3237": {
-    "type": "PHONE_NUMBER",
-    "original": "+ 91 20 4505 3237",
-    "replacement": "914.289.3252x88095"
-  },
-  "cs.connect@kshinternational.com": {
-    "type": "EMAIL_ADDRESS",
-    "original": "cs.connect@kshinternational.com",
-    "replacement": "hickmannatasha@example.com"
-  },
-  "www.kshinternational.com": {
-    "type": "URL",
-    "original": "www.kshinternational.com",
-    "replacement": "http://www.humphrey.com/"
-  },
-  "this red herring prospectus": {
-    "type": "ORGANIZATION",
-    "original": "This Red Herring Prospectus",
-    "replacement": "Tucker, Jones and Hodges"
-  },
-  "corporate office": {
-    "type": "ORGANIZATION",
-    "original": "Corporate Office",
-    "replacement": "Anderson Group"
-  },
-  "technical and industry related terms": {
-    "type": "ORGANIZATION",
-    "original": "Technical and Industry Related Terms",
-    "replacement": "Martin, Rose and Obrien"
-  },
-  "key financial and operating metrics": {
-    "type": "ORGANIZATION",
-    "original": "Key Financial and Operating Metrics",
-    "replacement": "Hickman Ltd"
-  },
-  "the republic of india": {
-    "type": "LOCATION",
-    "original": "the Republic of India",
-    "replacement": "5787 John Circles Suite 098, New Jeffrey, CA 93279"
-  },
-  "the “state government": {
-    "type": "ORGANIZATION",
-    "original": "the “State Government",
-    "replacement": "Brown, Jones and Johnson"
-  },
-  "the government of india": {
-    "type": "ORGANIZATION",
-    "original": "the Government of India",
-    "replacement": "Jones-Young"
-  },
-  "us": {
-    "type": "LOCATION",
-    "original": "US",
-    "replacement": "299 Sanchez Mountains, Leeville, TN 56999"
-  },
-  "usa": {
-    "type": "LOCATION",
-    "original": "USA",
-    "replacement": "0106 Mcbride Coves Apt. 338, Taylorburgh, KY 61138"
-  },
-  "u.s.": {
-    "type": "LOCATION",
-    "original": "U.S.",
-    "replacement": "8108 Tanya Terrace, East Richard, NJ 28517"
-  },
-  "the “united states": {
-    "type": "LOCATION",
-    "original": "the “United States",
-    "replacement": "60647 Henderson Street, Mooreport, IL 08166"
-  },
-  "the united states of america": {
-    "type": "LOCATION",
-    "original": "the United States of America",
-    "replacement": "500 Shaw Walk, North Susan, CO 24857"
-  },
-  "eu": {
-    "type": "ORGANIZATION",
-    "original": "EU",
-    "replacement": "Larson Ltd"
-  },
-  "the european union": {
-    "type": "ORGANIZATION",
-    "original": "the European Union",
-    "replacement": "Powell PLC"
-  },
-  "sweden": {
-    "type": "LOCATION",
-    "original": "Sweden",
-    "replacement": "169 Donovan Ford, Johnfurt, DC 88540"
-  },
-  "financial data": {
-    "type": "ORGANIZATION",
-    "original": "Financial Data",
-    "replacement": "Evans, Stewart and Walton"
-  },
-  "a fiscal/fiscal year": {
-    "type": "ORGANIZATION",
-    "original": "a Fiscal/Fiscal Year",
-    "replacement": "Smith PLC"
-  },
-  "the restated financial statements": {
-    "type": "ORGANIZATION",
-    "original": "the Restated Financial Statements",
-    "replacement": "Ferrell, Jones and Lewis"
-  },
-  "icai": {
-    "type": "ORGANIZATION",
-    "original": "ICAI",
-    "replacement": "Anderson-Bailey"
-  },
-  "the indian accounting standards": {
-    "type": "ORGANIZATION",
-    "original": "the Indian Accounting Standards",
-    "replacement": "Suarez LLC"
-  },
-  "company": {
-    "type": "ORGANIZATION",
-    "original": "Company",
-    "replacement": "Moore-Bass"
-  },
-  "united states": {
-    "type": "LOCATION",
-    "original": "United States",
-    "replacement": "841 Joseph Coves, West Juan, IL 94559"
-  },
-  "non-gaap financial": {
-    "type": "ORGANIZATION",
-    "original": "Non-GAAP Financial",
-    "replacement": "Harris-Walters"
-  },
-  "ebitda": {
-    "type": "ORGANIZATION",
-    "original": "EBITDA",
-    "replacement": "Wagner-King"
-  },
-  "ebitda margin": {
-    "type": "ORGANIZATION",
-    "original": "EBITDA Margin",
-    "replacement": "Davis Group"
-  },
-  "adjusted ebitda": {
-    "type": "ORGANIZATION",
-    "original": "Adjusted EBITDA",
-    "replacement": "Williams-Cook"
-  },
-  "care analytics and advisory private limited": {
-    "type": "ORGANIZATION",
-    "original": "CARE Analytics and Advisory Private Limited",
-    "replacement": "Walsh LLC"
-  },
-  "offer": {
-    "type": "ORGANIZATION",
-    "original": "Offer",
-    "replacement": "Figueroa PLC"
-  },
-  "https://kshinternational.com/investor-relations/industry-report/.": {
-    "type": "URL",
-    "original": "https://kshinternational.com/investor-relations/industry-report/.",
-    "replacement": "https://www.jones.com/"
-  },
-  "careedge research": {
-    "type": "ORGANIZATION",
-    "original": "CareEdge Research",
-    "replacement": "Johnson, Wood and Tran"
-  },
-  "the promoter selling shareholders": {
-    "type": "ORGANIZATION",
-    "original": "the Promoter Selling Shareholders",
-    "replacement": "Anderson-Parker"
-  },
-  "the care report": {
-    "type": "ORGANIZATION",
-    "original": "the CARE Report",
-    "replacement": "Nolan and Sons"
-  },
-  "inr": {
-    "type": "ORGANIZATION",
-    "original": "INR",
-    "replacement": "Wright, Garcia and Deleon"
-  },
-  "₹": {
-    "type": "ORGANIZATION",
-    "original": "₹",
-    "replacement": "Dickson-Brady"
-  },
-  "u.s": {
-    "type": "LOCATION",
-    "original": "U.S",
-    "replacement": "PSC 3226, Box 0256, APO AP 96846"
-  },
-  "usd": {
-    "type": "LOCATION",
-    "original": "USD",
-    "replacement": "16073 Lisa Mount Suite 433, Lake Jamesmouth, KY 09600"
-  },
-  "united states dollars": {
-    "type": "LOCATION",
-    "original": "United States Dollars",
-    "replacement": "Unit 4586 Box 8501, DPO AA 23906"
-  },
-  "www.fbil.org.in.": {
-    "type": "URL",
-    "original": "www.fbil.org.in.",
-    "replacement": "https://www.carlson.com/"
-  },
-  "www.oanda.com/bvi-en/": {
-    "type": "URL",
-    "original": "www.oanda.com/bvi-en/",
-    "replacement": "https://www.lam-lee.com/"
-  },
-  "syndicate": {
-    "type": "ORGANIZATION",
-    "original": "Syndicate",
-    "replacement": "Graham, Meyer and Drake"
-  },
-  "the stock exchanges": {
-    "type": "ORGANIZATION",
-    "original": "the Stock Exchanges",
-    "replacement": "Ball, Harmon and Lambert"
-  },
-  "kushal subbayya hegde": {
-    "type": "ORGANIZATION",
-    "original": "Kushal Subbayya Hegde",
-    "replacement": "Reynolds-Rush"
-  },
-  "pushpa kushal hegde": {
-    "type": "PERSON",
-    "original": "Pushpa Kushal Hegde",
-    "replacement": "Lisa Alvarado"
-  },
-  "rajesh kushal hegde": {
-    "type": "PERSON",
-    "original": "Rajesh Kushal Hegde",
-    "replacement": "Steven Hunter"
-  },
-  "rohit kushal hegde": {
-    "type": "PERSON",
-    "original": "Rohit Kushal Hegde",
-    "replacement": "Erika Terry"
-  },
-  "rakhi girija shetty": {
-    "type": "PERSON",
-    "original": "Rakhi Girija Shetty",
-    "replacement": "Cheryl Ortega"
-  },
-  "dhaulagiri family trust": {
-    "type": "ORGANIZATION",
-    "original": "Dhaulagiri Family Trust",
-    "replacement": "Byrd-Orr"
-  },
-  "everest family trust": {
-    "type": "ORGANIZATION",
-    "original": "Everest Family Trust",
-    "replacement": "Carroll, Sullivan and Bass"
-  },
-  "makalu family trust": {
-    "type": "ORGANIZATION",
-    "original": "Makalu Family Trust",
-    "replacement": "Mitchell-Jordan"
-  },
-  "broad family trust": {
-    "type": "ORGANIZATION",
-    "original": "Broad Family Trust",
-    "replacement": "Lawson, Morris and Ramos"
-  },
-  "annapurna family trust": {
-    "type": "ORGANIZATION",
-    "original": "Annapurna Family Trust",
-    "replacement": "Lewis, Kennedy and Santana"
-  },
-  "kanchenjunga family trust": {
-    "type": "ORGANIZATION",
-    "original": "Kanchenjunga Family Trust",
-    "replacement": "Jackson, Miller and Robertson"
-  },
-  "waterloo industrial park vi private limited": {
-    "type": "ORGANIZATION",
-    "original": "Waterloo Industrial Park VI Private Limited",
-    "replacement": "Harvey, Davis and Crane"
-  },
-  "the fresh issue": {
-    "type": "ORGANIZATION",
-    "original": "the Fresh Issue",
-    "replacement": "Chambers and Sons"
-  },
-  "the offer for sale": {
-    "type": "ORGANIZATION",
-    "original": "the Offer for Sale",
-    "replacement": "Hernandez Inc"
-  },
-  "the net proceeds": {
-    "type": "ORGANIZATION",
-    "original": "The Net Proceeds",
-    "replacement": "Riggs PLC"
-  },
-  "the offer price": {
-    "type": "ORGANIZATION",
-    "original": "the Offer Price",
-    "replacement": "Gibson Ltd"
-  },
-  "our promoter group": {
-    "type": "ORGANIZATION",
-    "original": "our Promoter Group",
-    "replacement": "Lee, Horton and Snyder"
-  },
-  "the basis of allotment": {
-    "type": "ORGANIZATION",
-    "original": "the Basis of Allotment",
-    "replacement": "Hernandez Ltd"
-  },
-  "equity share": {
-    "type": "ORGANIZATION",
-    "original": "Equity Share",
-    "replacement": "Stafford Inc"
-  },
-  "capital reserve": {
-    "type": "ORGANIZATION",
-    "original": "capital reserve",
-    "replacement": "Robinson-Brock"
-  },
-  "indian accounting standard": {
-    "type": "ORGANIZATION",
-    "original": "Indian Accounting Standard",
-    "replacement": "Holmes, Williams and Wright"
-  },
-  "the split of equity shares": {
-    "type": "ORGANIZATION",
-    "original": "The Split of Equity Shares",
-    "replacement": "Bryant Group"
-  },
-  "ind as 33": {
-    "type": "ORGANIZATION",
-    "original": "Ind AS 33",
-    "replacement": "Schmidt, Hansen and Stewart"
-  },
-  "the company / net worth": {
-    "type": "ORGANIZATION",
-    "original": "the Company / Net Worth",
-    "replacement": "Salazar-Ball"
-  },
-  "bonus issue": {
-    "type": "ORGANIZATION",
-    "original": "Bonus Issue",
-    "replacement": "Simmons, Meadows and Griffin"
-  },
-  "the statutory auditors": {
-    "type": "ORGANIZATION",
-    "original": "the Statutory Auditors",
-    "replacement": "Manning Group"
-  },
-  "senior management": {
-    "type": "ORGANIZATION",
-    "original": "Senior Management",
-    "replacement": "Green-Wright"
-  },
-  "the materiality policy": {
-    "type": "ORGANIZATION",
-    "original": "the Materiality Policy",
-    "replacement": "Ramirez, Strickland and Washington"
-  },
-  "sandesh bhagwat": {
-    "type": "PERSON",
-    "original": "Sandesh Bhagwat",
-    "replacement": "Jeremiah Reeves"
-  },
-  "amod joshi": {
-    "type": "PERSON",
-    "original": "Amod Joshi",
-    "replacement": "George Orozco"
-  },
-  "cfo": {
-    "type": "ORGANIZATION",
-    "original": "CFO",
-    "replacement": "Taylor and Sons"
+    "original": "Baner, Pune",
+    "replacement": "76483 Cameron Trail, East Lydiamouth, MO 35594"
   },
   "sarthak malvadkar": {
     "type": "PERSON",
     "original": "Sarthak Malvadkar",
-    "replacement": "Christian Lewis"
+    "replacement": "Thomas Bradley"
   },
-  "cs": {
+  "+ 91 20 4505 3237": {
+    "type": "PHONE_NUMBER",
+    "original": "+ 91 20 4505 3237",
+    "replacement": "001-653-876-7242x388"
+  },
+  "cs.connect@kshinternational.com": {
+    "type": "EMAIL_ADDRESS",
+    "original": "cs.connect@kshinternational.com",
+    "replacement": "icox@example.net"
+  },
+  "www.kshinternational.com": {
+    "type": "URL",
+    "original": "www.kshinternational.com",
+    "replacement": "https://www.callahan.com/"
+  },
+  "technical and industry related terms": {
     "type": "ORGANIZATION",
-    "original": "CS",
-    "replacement": "Russell-Daniels"
+    "original": "Technical and Industry Related Terms",
+    "replacement": "Henderson, Brown and James"
+  },
+  "key financial and operating metrics": {
+    "type": "ORGANIZATION",
+    "original": "Key Financial and Operating Metrics",
+    "replacement": "Rice-Maddox"
+  },
+  "the republic of india": {
+    "type": "LOCATION",
+    "original": "the Republic of India",
+    "replacement": "184 Rodriguez Mews, South Aaron, VA 94830"
+  },
+  "the government of india": {
+    "type": "ORGANIZATION",
+    "original": "the Government of India",
+    "replacement": "Stanton-Gill"
+  },
+  "the “united states": {
+    "type": "LOCATION",
+    "original": "the “United States",
+    "replacement": "489 Eric Track, New Stephanie, NC 00575"
+  },
+  "the united states of america": {
+    "type": "LOCATION",
+    "original": "the United States of America",
+    "replacement": "15430 Natalie Common Apt. 718, East Donna, OH 22144"
+  },
+  "eu": {
+    "type": "ORGANIZATION",
+    "original": "EU",
+    "replacement": "Rose-Obrien"
+  },
+  "the european union": {
+    "type": "ORGANIZATION",
+    "original": "the European Union",
+    "replacement": "Hickman Ltd"
+  },
+  "financial data": {
+    "type": "ORGANIZATION",
+    "original": "Financial Data",
+    "replacement": "Harris, Collins and Carney"
+  },
+  "a fiscal/fiscal year": {
+    "type": "ORGANIZATION",
+    "original": "a Fiscal/Fiscal Year",
+    "replacement": "Brooks, Lam and Hayes"
+  },
+  "the indian accounting standards": {
+    "type": "ORGANIZATION",
+    "original": "the Indian Accounting Standards",
+    "replacement": "Walker LLC"
+  },
+  "non-gaap financial": {
+    "type": "ORGANIZATION",
+    "original": "Non-GAAP Financial",
+    "replacement": "Chapman and Sons"
+  },
+  "care analytics and advisory private limited": {
+    "type": "ORGANIZATION",
+    "original": "CARE Analytics and Advisory Private Limited",
+    "replacement": "Robinson, Jones and Welch"
+  },
+  "https://kshinternational.com/investor-relations/industry-report/.": {
+    "type": "URL",
+    "original": "https://kshinternational.com/investor-relations/industry-report/.",
+    "replacement": "http://www.heath.net/"
+  },
+  "www.fbil.org.in.": {
+    "type": "URL",
+    "original": "www.fbil.org.in.",
+    "replacement": "http://washington.org/"
+  },
+  "www.oanda.com/bvi-en/": {
+    "type": "URL",
+    "original": "www.oanda.com/bvi-en/",
+    "replacement": "https://www.aguirre-lee.com/"
+  },
+  "kushal subbayya hegde": {
+    "type": "ORGANIZATION",
+    "original": "Kushal Subbayya Hegde",
+    "replacement": "Jordan, Henderson and Owens"
+  },
+  "pushpa kushal hegde": {
+    "type": "PERSON",
+    "original": "Pushpa Kushal Hegde",
+    "replacement": "Megan Joyce"
+  },
+  "rajesh kushal hegde": {
+    "type": "PERSON",
+    "original": "Rajesh Kushal Hegde",
+    "replacement": "James Morgan"
+  },
+  "rohit kushal hegde": {
+    "type": "PERSON",
+    "original": "Rohit Kushal Hegde",
+    "replacement": "Danielle Lee"
+  },
+  "rakhi girija shetty": {
+    "type": "PERSON",
+    "original": "Rakhi Girija Shetty",
+    "replacement": "Javier Ramirez"
+  },
+  "dhaulagiri family trust": {
+    "type": "ORGANIZATION",
+    "original": "Dhaulagiri Family Trust",
+    "replacement": "Baxter Inc"
+  },
+  "everest family trust": {
+    "type": "ORGANIZATION",
+    "original": "Everest Family Trust",
+    "replacement": "Morton-Chase"
+  },
+  "makalu family trust": {
+    "type": "ORGANIZATION",
+    "original": "Makalu Family Trust",
+    "replacement": "Williams PLC"
+  },
+  "broad family trust": {
+    "type": "ORGANIZATION",
+    "original": "Broad Family Trust",
+    "replacement": "Novak and Sons"
+  },
+  "annapurna family trust": {
+    "type": "ORGANIZATION",
+    "original": "Annapurna Family Trust",
+    "replacement": "Russell Group"
+  },
+  "kanchenjunga family trust": {
+    "type": "ORGANIZATION",
+    "original": "Kanchenjunga Family Trust",
+    "replacement": "Hancock Inc"
+  },
+  "waterloo industrial park vi private limited": {
+    "type": "ORGANIZATION",
+    "original": "Waterloo Industrial Park VI Private Limited",
+    "replacement": "Gray Group"
+  },
+  "capital reserve": {
+    "type": "ORGANIZATION",
+    "original": "capital reserve",
+    "replacement": "House-Glover"
+  },
+  "indian accounting standard": {
+    "type": "ORGANIZATION",
+    "original": "Indian Accounting Standard",
+    "replacement": "Henderson-Bernard"
+  },
+  "the company / net worth": {
+    "type": "ORGANIZATION",
+    "original": "the Company / Net Worth",
+    "replacement": "Stanley, Tucker and Lee"
+  },
+  "the statutory auditors": {
+    "type": "ORGANIZATION",
+    "original": "the Statutory Auditors",
+    "replacement": "Novak PLC"
+  },
+  "sandesh bhagwat": {
+    "type": "PERSON",
+    "original": "Sandesh Bhagwat",
+    "replacement": "Amy Edwards"
+  },
+  "amod joshi": {
+    "type": "PERSON",
+    "original": "Amod Joshi",
+    "replacement": "John Calhoun"
   },
   "ganesh prasad": {
     "type": "PERSON",
     "original": "Ganesh Prasad",
-    "replacement": "Daniel Fisher"
-  },
-  "group companies": {
-    "type": "ORGANIZATION",
-    "original": "Group Companies",
-    "replacement": "Shah, Smith and Gilmore"
-  },
-  "ind": {
-    "type": "ORGANIZATION",
-    "original": "Ind",
-    "replacement": "James, Smith and Bell"
-  },
-  "key managerial personnel": {
-    "type": "ORGANIZATION",
-    "original": "Key Managerial Personnel",
-    "replacement": "Castaneda-Ashley"
+    "replacement": "Amy Romero"
   },
   "related party transaction": {
     "type": "ORGANIZATION",
     "original": "Related Party Transaction",
-    "replacement": "Medina-Navarro"
+    "replacement": "Jones Inc"
   },
   "kirtane & pandit llp": {
     "type": "ORGANIZATION",
     "original": "Kirtane & Pandit LLP",
-    "replacement": "Hurst, Freeman and Nelson"
+    "replacement": "Hensley, Powell and David"
   },
   "chartered accountants": {
     "type": "ORGANIZATION",
     "original": "Chartered Accountants",
-    "replacement": "Johnson-Rogers"
+    "replacement": "Sanchez, Wheeler and Harvey"
   },
-  "# impact of": {
+  "impact of": {
     "type": "ORGANIZATION",
-    "original": "#\tImpact of",
-    "replacement": "Yates, Ramsey and Pittman"
-  },
-  "the promoter group": {
-    "type": "ORGANIZATION",
-    "original": "the Promoter Group",
-    "replacement": "Hooper PLC"
+    "original": "Impact of",
+    "replacement": "Sandoval-Cunningham"
   },
   "secondary transfer of equity": {
     "type": "ORGANIZATION",
     "original": "Secondary Transfer of Equity",
-    "replacement": "Meadows PLC"
-  },
-  "fiscals": {
-    "type": "PERSON",
-    "original": "Fiscals",
-    "replacement": "Alyssa Day"
+    "replacement": "Donovan-Harris"
   },
   "al-ahleia switchgear co.": {
     "type": "ORGANIZATION",
     "original": "Al-Ahleia Switchgear Co.",
-    "replacement": "Camacho and Sons"
+    "replacement": "Edwards, Baker and Anderson"
   },
   "bharat bijlee limited": {
     "type": "ORGANIZATION",
     "original": "Bharat Bijlee Limited",
-    "replacement": "Green LLC"
+    "replacement": "Evans, Stewart and Walton"
   },
   "cg power and industrial solutions limited": {
     "type": "ORGANIZATION",
     "original": "CG Power and Industrial Solutions Limited",
-    "replacement": "Gibson LLC"
+    "replacement": "Smith PLC"
   },
   "emirates transformer & switchgear limited": {
     "type": "ORGANIZATION",
     "original": "Emirates Transformer & Switchgear Limited",
-    "replacement": "Ramirez-Bean"
+    "replacement": "Ferrell, Jones and Lewis"
   },
   "georgia transformer corporation": {
     "type": "ORGANIZATION",
     "original": "Georgia Transformer Corporation",
-    "replacement": "King-Miller"
+    "replacement": "Anderson-Bailey"
   },
   "nidec industrial automation india private limited": {
     "type": "ORGANIZATION",
     "original": "Nidec Industrial Automation India Private Limited",
-    "replacement": "Curry Inc"
+    "replacement": "Suarez LLC"
   },
   "transformers & rectifiers": {
     "type": "ORGANIZATION",
     "original": "Transformers & Rectifiers",
-    "replacement": "Walker-Jones"
+    "replacement": "Moore-Bass"
   },
   "india) limited": {
     "type": "ORGANIZATION",
     "original": "India) Limited",
-    "replacement": "Williams, Johnson and Wright"
+    "replacement": "Turner, Riggs and Roman"
   },
   "virginia transformer corporation": {
     "type": "ORGANIZATION",
     "original": "Virginia Transformer Corporation",
-    "replacement": "Howell and Sons"
-  },
-  "the offer documents": {
-    "type": "ORGANIZATION",
-    "original": "the Offer Documents",
-    "replacement": "Wells Inc"
+    "replacement": "Smith, Montoya and Evans"
   },
   "ahlstrom sweden ab": {
     "type": "ORGANIZATION",
     "original": "Ahlstrom Sweden AB",
-    "replacement": "Gould, Marshall and Scott"
+    "replacement": "Garcia, Humphrey and Baker"
   },
   "cindus corporation": {
     "type": "ORGANIZATION",
     "original": "Cindus Corporation",
-    "replacement": "Jackson-Lawson"
+    "replacement": "Newton and Sons"
   },
   "elantas beck india limited": {
     "type": "ORGANIZATION",
     "original": "Elantas Beck India Limited",
-    "replacement": "Higgins, Strickland and Martin"
+    "replacement": "Campbell-Clark"
   },
   "hindalco industries limited": {
     "type": "ORGANIZATION",
     "original": "Hindalco Industries Limited",
-    "replacement": "Rodriguez-Johnson"
+    "replacement": "Harris-Walters"
   },
   "polycom associates": {
     "type": "ORGANIZATION",
     "original": "Polycom Associates",
-    "replacement": "Johnston-Odonnell"
+    "replacement": "Wagner-King"
   },
   "savli copper products private limited": {
     "type": "ORGANIZATION",
     "original": "Savli Copper Products Private Limited",
-    "replacement": "Sanders-Espinoza"
+    "replacement": "Davis Group"
   },
   "union copper rod llc": {
     "type": "ORGANIZATION",
     "original": "Union Copper Rod LLC",
-    "replacement": "Vargas Ltd"
+    "replacement": "Williams-Cook"
   },
   "vedanta limited sterlite copper": {
     "type": "ORGANIZATION",
     "original": "Vedanta Limited Sterlite Copper",
-    "replacement": "Garcia LLC"
+    "replacement": "Walsh LLC"
   },
   "london metal exchange": {
     "type": "ORGANIZATION",
     "original": "London Metal Exchange",
-    "replacement": "Burke, Martinez and Riggs"
+    "replacement": "Figueroa PLC"
   },
   "gujarat": {
     "type": "LOCATION",
     "original": "Gujarat",
-    "replacement": "651 Smith Manor Suite 165, Zimmermanchester, HI 96681"
-  },
-  "uae": {
-    "type": "LOCATION",
-    "original": "UAE",
-    "replacement": "877 Petersen Ramp Suite 531, Nicolebury, WV 61411"
+    "replacement": "12805 Russell Canyon, Michaelton, MH 47399"
   },
   "the power sector": {
     "type": "ORGANIZATION",
     "original": "the Power Sector",
-    "replacement": "Bishop, Gray and Johnson"
-  },
-  "ev": {
-    "type": "ORGANIZATION",
-    "original": "EV",
-    "replacement": "White-Lewis"
-  },
-  "supa facility": {
-    "type": "PERSON",
-    "original": "Supa Facility",
-    "replacement": "Gina Beard"
-  },
-  "chakan": {
-    "type": "LOCATION",
-    "original": "Chakan",
-    "replacement": "083 John Lodge Suite 837, Westtown, CO 39067"
+    "replacement": "Fleming Ltd"
   },
   "the proposed capital expenditure": {
     "type": "ORGANIZATION",
     "original": "the Proposed Capital Expenditure",
-    "replacement": "Sullivan and Sons"
+    "replacement": "Gomez PLC"
   },
   "the ksh international chakan internal kamgar sangathna": {
     "type": "ORGANIZATION",
     "original": "the KSH International Chakan Internal Kamgar Sangathna",
-    "replacement": "Beck-Wood"
-  },
-  "supa": {
-    "type": "PERSON",
-    "original": "Supa",
-    "replacement": "Hailey Barajas"
-  },
-  "ahilyanagar": {
-    "type": "PERSON",
-    "original": "Ahilyanagar",
-    "replacement": "Heather Chavez"
-  },
-  "ahmednagar": {
-    "type": "PERSON",
-    "original": "Ahmednagar",
-    "replacement": "David Griffith"
-  },
-  "mt": {
-    "type": "LOCATION",
-    "original": "MT",
-    "replacement": "37498 Hooper Village, West Jeremy, HI 40119"
-  },
-  "the supa facility": {
-    "type": "ORGANIZATION",
-    "original": "the Supa Facility",
-    "replacement": "Erickson and Sons"
+    "replacement": "Dickson-Brady"
   },
   "empaneled picc": {
     "type": "ORGANIZATION",
     "original": "empaneled PICC",
-    "replacement": "Williams-Brown"
-  },
-  "ctc": {
-    "type": "ORGANIZATION",
-    "original": "CTC",
-    "replacement": "Terry-Martinez"
+    "replacement": "Hancock and Sons"
   },
   "business - quality control, services": {
     "type": "ORGANIZATION",
     "original": "Business - Quality Control, Services",
-    "replacement": "Garcia-Smith"
+    "replacement": "Johnson-Doyle"
   },
   "ministry of commerce and industry, government of india": {
     "type": "ORGANIZATION",
     "original": "Ministry of Commerce and Industry, Government of India",
-    "replacement": "Harrison-Alexander"
-  },
-  "the united states": {
-    "type": "LOCATION",
-    "original": "the United States",
-    "replacement": "7116 Jones Roads, East Edwardshire, ME 11665"
+    "replacement": "Patton-Jenkins"
   },
   "cts": {
     "type": "ORGANIZATION",
     "original": "CTS",
-    "replacement": "Wilson Group"
+    "replacement": "Shields, Cochran and Adams"
   },
   "hts 8544": {
     "type": "ORGANIZATION",
     "original": "HTS 8544",
-    "replacement": "Carlson, Montgomery and Rowe"
+    "replacement": "Rodriguez, Brennan and Garrison"
   },
   "maharashtra sales tax department": {
     "type": "ORGANIZATION",
     "original": "Maharashtra Sales Tax Department",
-    "replacement": "Hayes-Ramos"
+    "replacement": "Gonzalez Group"
   },
   "the maharashtra state tax on professions, trades": {
     "type": "ORGANIZATION",
     "original": "the Maharashtra State Tax on Professions, Trades",
-    "replacement": "Branch, Torres and Oliver"
+    "replacement": "Torres-Pope"
   },
   "callings and employment act": {
     "type": "ORGANIZATION",
     "original": "Callings and Employment Act",
-    "replacement": "Choi, Garcia and Farmer"
+    "replacement": "Walker Ltd"
   },
   "the pune metropolitan region development authority": {
     "type": "ORGANIZATION",
     "original": "the Pune Metropolitan Region Development Authority",
-    "replacement": "Clark, Guerrero and Moore"
+    "replacement": "Ross LLC"
   },
   "the ministry of corporate affairs": {
     "type": "ORGANIZATION",
     "original": "the Ministry of Corporate Affairs",
-    "replacement": "Arnold and Sons"
+    "replacement": "Rasmussen LLC"
   },
   "mca portal": {
     "type": "ORGANIZATION",
     "original": "MCA Portal",
-    "replacement": "Ortiz Ltd"
-  },
-  "the fiscal 1980": {
-    "type": "ORGANIZATION",
-    "original": "the Fiscal 1980",
-    "replacement": "Harrison, Johnson and Roberts"
+    "replacement": "May-Ross"
   },
   "kanj and co llp": {
     "type": "ORGANIZATION",
     "original": "Kanj and Co LLP",
-    "replacement": "Warner-Gibson"
+    "replacement": "Rivera, Johnson and Wiley"
   },
   "the practicing company": {
     "type": "ORGANIZATION",
     "original": "the Practicing Company",
-    "replacement": "Hall, Baker and Moody"
+    "replacement": "White-Estes"
   },
   "karunakar n. bhandary": {
     "type": "PERSON",
     "original": "Karunakar N. Bhandary",
-    "replacement": "Regina Gonzalez"
+    "replacement": "Brian Hamilton"
   },
   "narayna b. shetty": {
     "type": "PERSON",
     "original": "Narayna B. Shetty",
-    "replacement": "Danny Hernandez"
+    "replacement": "Emily Obrien"
   },
   "jayaram n. shetty": {
     "type": "PERSON",
     "original": "Jayaram N. Shetty",
-    "replacement": "Charles Brown"
+    "replacement": "Janice Ray"
   },
   "trade": {
     "type": "ORGANIZATION",
     "original": "Trade",
-    "replacement": "Larson-Holloway"
+    "replacement": "Williams-Graham"
   },
   "cogs": {
     "type": "ORGANIZATION",
     "original": "COGS",
-    "replacement": "Gonzales-Harrison"
-  },
-  "company, promoters or directors": {
-    "type": "ORGANIZATION",
-    "original": "Company, Promoters or Directors",
-    "replacement": "Lyons-Bender"
-  },
-  "the independent chartered engineer": {
-    "type": "ORGANIZATION",
-    "original": "the Independent Chartered Engineer",
-    "replacement": "Fernandez, Kim and George"
-  },
-  "rw": {
-    "type": "ORGANIZATION",
-    "original": "RW",
-    "replacement": "Navarro-Munoz"
-  },
-  "supa parner industrial park": {
-    "type": "PERSON",
-    "original": "Supa Parner Industrial Park",
-    "replacement": "Darryl Craig"
-  },
-  "mauje palve khurd": {
-    "type": "PERSON",
-    "original": "Mauje Palve Khurd",
-    "replacement": "Laurie Smith"
-  },
-  "taluka parner": {
-    "type": "PERSON",
-    "original": "Taluka Parner",
-    "replacement": "Samantha Johnston"
+    "replacement": "Frost, Ryan and Ball"
   },
   "dist": {
     "type": "ORGANIZATION",
     "original": "Dist",
-    "replacement": "Ruiz Ltd"
+    "replacement": "Mclaughlin, Gonzalez and Reynolds"
   },
   "the maharashtra pollution control board for phase": {
     "type": "ORGANIZATION",
     "original": "the Maharashtra Pollution Control Board for Phase",
-    "replacement": "Moon-White"
-  },
-  "cto": {
-    "type": "ORGANIZATION",
-    "original": "CTO",
-    "replacement": "Graham, Olsen and Costa"
-  },
-  "taloja": {
-    "type": "LOCATION",
-    "original": "Taloja",
-    "replacement": "5125 Steele Heights Suite 807, West Johnnyville, WI 53477"
+    "replacement": "Mccall, Hanson and Alvarado"
   },
   "manufacturing facilities": {
     "type": "ORGANIZATION",
     "original": "Manufacturing Facilities",
-    "replacement": "Bryan, Smith and Booth"
-  },
-  "supa ahilyanagar": {
-    "type": "PERSON",
-    "original": "Supa Ahilyanagar",
-    "replacement": "Anthony Stone"
+    "replacement": "Cortez LLC"
   },
   "iso 9001:2015": {
     "type": "ORGANIZATION",
     "original": "ISO 9001:2015",
-    "replacement": "Avila, Garrett and Wolf"
+    "replacement": "Parker, Ortiz and Powell"
   },
   "tds": {
     "type": "ORGANIZATION",
     "original": "TDS",
-    "replacement": "Adams and Sons"
+    "replacement": "Spencer-Lee"
   },
   "labour welfare fund": {
     "type": "ORGANIZATION",
     "original": "labour welfare fund",
-    "replacement": "Kim-Wolfe"
-  },
-  "gst": {
-    "type": "ORGANIZATION",
-    "original": "GST",
-    "replacement": "Johnson Ltd"
+    "replacement": "Bentley, Byrd and Orr"
   },
   "mw": {
     "type": "ORGANIZATION",
     "original": "MW",
-    "replacement": "Lloyd, Mckinney and Collins"
+    "replacement": "Carroll, Sullivan and Bass"
   },
   "₹4.49 million": {
     "type": "ORGANIZATION",
     "original": "₹4.49 million",
-    "replacement": "Tran Inc"
+    "replacement": "Mitchell-Jordan"
   },
   "₹12.62 million": {
     "type": "ORGANIZATION",
     "original": "₹12.62 million",
-    "replacement": "Gay Inc"
+    "replacement": "Lawson, Morris and Ramos"
   },
   "care ratings limited": {
     "type": "ORGANIZATION",
     "original": "Care Ratings Limited",
-    "replacement": "Valentine-Holland"
+    "replacement": "Lewis, Kennedy and Santana"
   },
   "euro": {
     "type": "ORGANIZATION",
     "original": "EURO",
-    "replacement": "Jimenez Ltd"
-  },
-  "sek": {
-    "type": "LOCATION",
-    "original": "SEK",
-    "replacement": "7737 Patrick Rapid Apt. 146, Sarahhaven, KY 00837"
-  },
-  "the objects of the offer": {
-    "type": "ORGANIZATION",
-    "original": "the Objects of the Offer",
-    "replacement": "Barber-Monroe"
-  },
-  "bank": {
-    "type": "ORGANIZATION",
-    "original": "Bank",
-    "replacement": "Duarte, Burns and Hernandez"
-  },
-  "individual promoters": {
-    "type": "ORGANIZATION",
-    "original": "Individual Promoters",
-    "replacement": "Washington, Cook and Hines"
+    "replacement": "Jackson, Miller and Robertson"
   },
   "independent directors": {
     "type": "ORGANIZATION",
     "original": "Independent Directors",
-    "replacement": "Gibson-Morris"
+    "replacement": "Harvey, Davis and Crane"
   },
   "dinesh hirachand munot": {
     "type": "PERSON",
     "original": "Dinesh Hirachand Munot",
-    "replacement": "Michael Armstrong"
+    "replacement": "Eric Drake"
   },
   "ajay shriram patil": {
     "type": "PERSON",
     "original": "Ajay Shriram Patil",
-    "replacement": "Reginald Williams"
+    "replacement": "Angel Riggs"
   },
   "the board of directors": {
     "type": "ORGANIZATION",
     "original": "the Board of Directors",
-    "replacement": "Kennedy, Mcintyre and James"
-  },
-  "the maharashtra state government": {
-    "type": "ORGANIZATION",
-    "original": "the Maharashtra State Government",
-    "replacement": "Sparks, Pearson and Hernandez"
+    "replacement": "Atkinson, Jones and Perry"
   },
   "the maharashtra industrial policy": {
     "type": "ORGANIZATION",
     "original": "the Maharashtra Industrial Policy",
-    "replacement": "Martinez PLC"
+    "replacement": "Johnston, Higgins and Cruz"
   },
   "mip": {
     "type": "ORGANIZATION",
     "original": "MIP",
-    "replacement": "Kane-Sawyer"
+    "replacement": "Sanchez-Douglas"
   },
   "directorate general of foreign trade": {
     "type": "ORGANIZATION",
     "original": "Directorate General of Foreign Trade",
-    "replacement": "Garcia-Lozano"
+    "replacement": "Stafford Inc"
   },
   "waterloo motors private limited": {
     "type": "ORGANIZATION",
     "original": "Waterloo Motors Private Limited",
-    "replacement": "Bowen Group"
+    "replacement": "Robinson-Brock"
   },
   "project management services private limited": {
     "type": "ORGANIZATION",
     "original": "Project Management Services Private Limited",
-    "replacement": "Booker, Jones and Harrington"
+    "replacement": "Holmes, Williams and Wright"
   },
   "kushal motors": {
     "type": "ORGANIZATION",
     "original": "Kushal Motors",
-    "replacement": "Morgan-Schwartz"
+    "replacement": "Bryant Group"
   },
   "electricals private limited": {
     "type": "ORGANIZATION",
     "original": "Electricals Private Limited",
-    "replacement": "Miller, Murphy and Craig"
+    "replacement": "Schmidt, Hansen and Stewart"
   },
   "waterloo industrial park iv private limited": {
     "type": "ORGANIZATION",
     "original": "Waterloo Industrial Park IV Private Limited",
-    "replacement": "James, Stewart and Higgins"
+    "replacement": "Salazar-Ball"
   },
   "xv": {
     "type": "ORGANIZATION",
     "original": "xv",
-    "replacement": "Brennan-Johnson"
+    "replacement": "Simmons, Meadows and Griffin"
   },
   "xvii": {
     "type": "ORGANIZATION",
     "original": "xvii",
-    "replacement": "Young Ltd"
-  },
-  "the group entities": {
-    "type": "ORGANIZATION",
-    "original": "the Group Entities",
-    "replacement": "Bright-Francis"
+    "replacement": "Manning Group"
   },
   "capital work in progress and inventory": {
     "type": "ORGANIZATION",
     "original": "Capital Work in Progress and Inventory",
-    "replacement": "Good-Hodges"
+    "replacement": "Green-Wright"
   },
   "freehold land and leasehold land": {
     "type": "ORGANIZATION",
     "original": "Freehold Land and Leasehold Land",
-    "replacement": "Brennan, Wallace and Benson"
+    "replacement": "Ramirez, Strickland and Washington"
   },
   "bank balances": {
     "type": "ORGANIZATION",
     "original": "Bank Balances",
-    "replacement": "Williams Inc"
+    "replacement": "Hill Inc"
   },
   "marine insurance": {
     "type": "ORGANIZATION",
     "original": "Marine Insurance",
-    "replacement": "Howard-Jordan"
+    "replacement": "Mitchell, Nelson and Flores"
   },
   "transit insurance and burglary policies": {
     "type": "ORGANIZATION",
     "original": "Transit Insurance and Burglary Policies",
-    "replacement": "Schmidt PLC"
+    "replacement": "Miller, Hernandez and Reyes"
   },
   "our board of directors": {
     "type": "ORGANIZATION",
     "original": "our Board of Directors",
-    "replacement": "Sparks, Jackson and Miller"
-  },
-  "the fiscals 2025": {
-    "type": "ORGANIZATION",
-    "original": "the Fiscals 2025",
-    "replacement": "Harvey-Allen"
-  },
-  "audit committee": {
-    "type": "ORGANIZATION",
-    "original": "Audit Committee",
-    "replacement": "Thomas, Murray and King"
+    "replacement": "Mccarthy Inc"
   },
   "cloud services vendor": {
     "type": "ORGANIZATION",
     "original": "Cloud Services Vendor",
-    "replacement": "Estrada-Nolan"
-  },
-  "ipo committee": {
-    "type": "ORGANIZATION",
-    "original": "IPO Committee",
-    "replacement": "Santana-Byrd"
-  },
-  "the designated stock exchange": {
-    "type": "ORGANIZATION",
-    "original": "the Designated Stock Exchange",
-    "replacement": "Jones LLC"
+    "replacement": "Russell-Daniels"
   },
   "the securities contracts (regulation) rules": {
     "type": "ORGANIZATION",
     "original": "the Securities Contracts (Regulation) Rules",
-    "replacement": "Evans, Hayden and Vaughn"
+    "replacement": "Brown-Wall"
   },
-  "allotment": {
-    "type": "ORGANIZATION",
-    "original": "Allotment",
-    "replacement": "Bruce-Gonzalez"
-  },
-  "non-institutional investors": {
-    "type": "ORGANIZATION",
-    "original": "Non-Institutional Investors",
-    "replacement": "Castaneda-Rodriguez"
-  },
-  "retail individual investors": {
-    "type": "ORGANIZATION",
-    "original": "Retail Individual Investors",
-    "replacement": "Armstrong-Andrews"
-  },
-  "the retail portion": {
-    "type": "ORGANIZATION",
-    "original": "the Retail Portion",
-    "replacement": "Phillips, Spence and Barrett"
-  },
-  "the non-institutional portion": {
-    "type": "ORGANIZATION",
-    "original": "the Non-Institutional Portion",
-    "replacement": "Smith-Grimes"
-  },
-  "life insurance companies and pension funds": {
-    "type": "ORGANIZATION",
-    "original": "Life Insurance Companies and Pension Funds",
-    "replacement": "Beltran, Lozano and Mcgee"
-  },
-  "qib": {
-    "type": "ORGANIZATION",
-    "original": "QIB",
-    "replacement": "Parsons-Hall"
-  },
-  "mutual funds": {
-    "type": "ORGANIZATION",
-    "original": "Mutual Funds",
-    "replacement": "Robinson-Lee"
-  },
-  "the mutual fund portion": {
-    "type": "ORGANIZATION",
-    "original": "the Mutual Fund Portion",
-    "replacement": "Byrd-Le"
-  },
-  "birdewadi chakan": {
+  "baner": {
     "type": "PERSON",
-    "original": "Birdewadi Chakan",
-    "replacement": "Sara Fuller"
-  },
-  "taluka-khed": {
-    "type": "PERSON",
-    "original": "Taluka-Khed",
-    "replacement": "Maria Parker"
+    "original": "Baner",
+    "replacement": "Randy Shah"
   },
   "pune 411 045": {
     "type": "ORGANIZATION",
     "original": "Pune 411 045",
-    "replacement": "Johnson-Diaz"
+    "replacement": "Gates PLC"
   },
   "maharashtra at pune": {
     "type": "ORGANIZATION",
     "original": "Maharashtra at Pune",
-    "replacement": "Davis LLC"
+    "replacement": "Woods-Bender"
   },
   "pcntda green building block": {
     "type": "ORGANIZATION",
     "original": "PCNTDA Green Building Block",
-    "replacement": "Burgess-Thompson"
+    "replacement": "Molina-Castaneda"
+  },
+  "taluka khed": {
+    "type": "PERSON",
+    "original": "Taluka Khed",
+    "replacement": "Jennifer Adkins"
   },
   "district pune": {
     "type": "LOCATION",
     "original": "District Pune",
-    "replacement": "842 Sloan Orchard Suite 517, East Karenbury, VI 89148"
+    "replacement": "3467 Paul Skyway, Ramseymouth, PW 17229"
   },
   "+ 91 20 45053237": {
     "type": "PHONE_NUMBER",
     "original": "+ 91 20 45053237",
-    "replacement": "001-868-751-6048x1754"
+    "replacement": "+1-280-669-9016x272"
   },
   "sarthak.malvadkar@kshinterantional.com": {
     "type": "EMAIL_ADDRESS",
     "original": "Sarthak.malvadkar@kshinterantional.com",
-    "replacement": "leonardthomas@example.net"
-  },
-  "registrar": {
-    "type": "ORGANIZATION",
-    "original": "Registrar",
-    "replacement": "Murphy, Bishop and Holland"
-  },
-  "allotted equity shares": {
-    "type": "ORGANIZATION",
-    "original": "Allotted Equity Shares",
-    "replacement": "Colon, Blankenship and Turner"
-  },
-  "first bidder": {
-    "type": "ORGANIZATION",
-    "original": "First Bidder",
-    "replacement": "Wilson-Williams"
-  },
-  "bidder": {
-    "type": "ORGANIZATION",
-    "original": "Bidder",
-    "replacement": "Torres Group"
-  },
-  "dp id": {
-    "type": "ORGANIZATION",
-    "original": "DP ID",
-    "replacement": "Davis PLC"
-  },
-  "client id": {
-    "type": "ORGANIZATION",
-    "original": "Client ID",
-    "replacement": "Price LLC"
-  },
-  "upi id": {
-    "type": "ORGANIZATION",
-    "original": "UPI ID",
-    "replacement": "Avery, Horton and Fernandez"
-  },
-  "pan": {
-    "type": "ORGANIZATION",
-    "original": "PAN",
-    "replacement": "Newton, Moore and Perry"
-  },
-  "asba account": {
-    "type": "ORGANIZATION",
-    "original": "ASBA Account",
-    "replacement": "Bass PLC"
+    "replacement": "dmurphy@example.com"
   },
   "the designated intermediary(ies": {
     "type": "ORGANIZATION",
     "original": "the Designated Intermediary(ies",
-    "replacement": "Crosby-Ramirez"
-  },
-  "asba": {
-    "type": "ORGANIZATION",
-    "original": "ASBA",
-    "replacement": "Wood, Ramos and Sampson"
-  },
-  "the anchor investor application form": {
-    "type": "ORGANIZATION",
-    "original": "the Anchor Investor Application Form",
-    "replacement": "Garcia-Jennings"
-  },
-  "nuvama wealth management limited": {
-    "type": "ORGANIZATION",
-    "original": "Nuvama Wealth Management Limited",
-    "replacement": "Winters, Newman and Brown"
+    "replacement": "Juarez-Gray"
   },
   "wing a, building no.": {
     "type": "ORGANIZATION",
     "original": "Wing A, Building No.",
-    "replacement": "Lopez-Martinez"
+    "replacement": "King-Miller"
   },
   "bandra kurla complex": {
     "type": "ORGANIZATION",
     "original": "Bandra Kurla Complex",
-    "replacement": "Davis-Lewis"
+    "replacement": "Curry Inc"
   },
-  "bandra east": {
+  "bandra east, mumbai": {
     "type": "LOCATION",
-    "original": "Bandra East",
-    "replacement": "53293 Maria Plaza, New Jason, VI 31040"
-  },
-  "mumbai": {
-    "type": "LOCATION",
-    "original": "Mumbai",
-    "replacement": "042 Amber Union, North Donna, AK 17776"
+    "original": "Bandra East, Mumbai",
+    "replacement": "Unit 5310 Box 0330, DPO AP 20474"
   },
   "+91 22 40094400": {
     "type": "PHONE_NUMBER",
     "original": "+91 22 40094400",
-    "replacement": "4538950240"
+    "replacement": "427.319.3745"
   },
   "ksh.ipo@nuvama.com": {
     "type": "EMAIL_ADDRESS",
     "original": "ksh.ipo@nuvama.com",
-    "replacement": "reesethomas@example.com"
+    "replacement": "tamirodriguez@example.org"
   },
   "www.nuvama.com": {
     "type": "URL",
     "original": "www.nuvama.com",
-    "replacement": "http://walker.net/"
+    "replacement": "https://david-gonzalez.org/"
   },
   "customerservice.mb@nuvama.com": {
     "type": "EMAIL_ADDRESS",
     "original": "customerservice.mb@nuvama.com",
-    "replacement": "stephen00@example.com"
+    "replacement": "curtisbarton@example.net"
   },
   "lokesh shah/ soumavo sarkar": {
     "type": "ORGANIZATION",
     "original": "Lokesh Shah/ Soumavo Sarkar",
-    "replacement": "Simmons-Rodriguez"
+    "replacement": "Trujillo, Hogan and Knight"
   },
-  "icici securities limited icici venture house": {
-    "type": "ORGANIZATION",
-    "original": "ICICI Securities Limited ICICI Venture House",
-    "replacement": "Browning, Jones and Miller"
+  "mumbai": {
+    "type": "LOCATION",
+    "original": "Mumbai",
+    "replacement": "518 Smith Manor Suite 165, Zimmermanchester, HI 96681"
   },
   "+91 22 6807 7100": {
     "type": "PHONE_NUMBER",
     "original": "+91 22 6807 7100",
-    "replacement": "+1-621-924-9985x698"
+    "replacement": "549.987.7694x53147"
   },
   "ksh@icicisecurities.com": {
     "type": "EMAIL_ADDRESS",
     "original": "ksh@icicisecurities.com",
-    "replacement": "sgarcia@example.org"
+    "replacement": "frogers@example.com"
   },
   "www.icicisecurities.com": {
     "type": "URL",
     "original": "www.icicisecurities.com",
-    "replacement": "http://beasley-gutierrez.info/"
+    "replacement": "http://kelly.com/"
   },
   "customercare@icicisecurities.com": {
     "type": "EMAIL_ADDRESS",
     "original": "customercare@icicisecurities.com",
-    "replacement": "gperry@example.com"
+    "replacement": "nicole48@example.org"
   },
   "kishan rastogi": {
     "type": "PERSON",
     "original": "Kishan Rastogi",
-    "replacement": "Maurice Brooks"
+    "replacement": "Cheryl Allen"
   },
   "abhijit diwan": {
     "type": "PERSON",
     "original": "Abhijit Diwan",
-    "replacement": "Thomas Jones"
+    "replacement": "Justin Allen"
   },
   "wing a": {
     "type": "ORGANIZATION",
     "original": "Wing A",
-    "replacement": "Davis Inc"
+    "replacement": "Brewer-Henry"
+  },
+  "bandra east": {
+    "type": "LOCATION",
+    "original": "Bandra East",
+    "replacement": "3634 Kennedy Pines, Ronaldside, MA 46613"
   },
   "+ 91 22 4009 4400": {
     "type": "PHONE_NUMBER",
     "original": "+ 91 22 4009 4400",
-    "replacement": "001-252-680-9885x1656"
-  },
-  "email": {
-    "type": "PERSON",
-    "original": "Email",
-    "replacement": "Heather Lane"
+    "replacement": "001-574-544-3135x182"
   },
   "prakash.boricha@nuvama.com": {
     "type": "EMAIL_ADDRESS",
     "original": "prakash.boricha@nuvama.com",
-    "replacement": "ericolson@example.org"
+    "replacement": "lhill@example.net"
   },
   "sheetal.parab@nuvama.com": {
     "type": "EMAIL_ADDRESS",
     "original": "sheetal.parab@nuvama.com",
-    "replacement": "megan51@example.com"
+    "replacement": "tina34@example.org"
   },
   "prakash boricha": {
     "type": "PERSON",
     "original": "Prakash Boricha",
-    "replacement": "Renee Bruce"
+    "replacement": "Eric Erickson"
   },
   "tower 2a & 2b": {
     "type": "ORGANIZATION",
     "original": "Tower 2A & 2B",
-    "replacement": "Austin, Day and Johnson"
+    "replacement": "Hill Inc"
   },
   "senapati": {
     "type": "LOCATION",
     "original": "Senapati",
-    "replacement": "USNV Johnson, FPO AA 92605"
-  },
-  "lower parel": {
-    "type": "PERSON",
-    "original": "Lower Parel",
-    "replacement": "Tammy Bell"
+    "replacement": "710 Harrison Mill, Jackton, KS 63117"
   },
   "ipo@trilegal.com": {
     "type": "EMAIL_ADDRESS",
     "original": "ipo@trilegal.com",
-    "replacement": "mollyknight@example.com"
+    "replacement": "shortrichard@example.org"
   },
   "+91 22 4079 1000": {
     "type": "PHONE_NUMBER",
     "original": "+91 22 4079 1000",
-    "replacement": "720-418-3667"
+    "replacement": "001-802-529-4131"
   },
   "mufg intime india private limited": {
     "type": "ORGANIZATION",
     "original": "MUFG Intime India Private Limited",
-    "replacement": "Collins-Nguyen"
+    "replacement": "James, Kerr and Evans"
   },
   "embassy": {
     "type": "ORGANIZATION",
     "original": "Embassy",
-    "replacement": "Carlson, Ware and Moore"
+    "replacement": "Branch, Torres and Oliver"
   },
   "1st floor": {
     "type": "ORGANIZATION",
     "original": "1st Floor",
-    "replacement": "Williams, Miller and Ramos"
-  },
-  "vikhroli": {
-    "type": "PERSON",
-    "original": "Vikhroli",
-    "replacement": "Lawrence Perry"
+    "replacement": "Choi, Garcia and Farmer"
   },
   "india telephone": {
     "type": "ORGANIZATION",
     "original": "India Telephone",
-    "replacement": "Fischer Inc"
+    "replacement": "Clark, Guerrero and Moore"
   },
   "91 81081 14949": {
     "type": "PHONE_NUMBER",
     "original": "91 81081 14949",
-    "replacement": "(261)249-7840x369"
+    "replacement": "(681)220-6797"
   },
   "kshinternational.ipo@in.mpms.mufg.com": {
     "type": "EMAIL_ADDRESS",
     "original": "kshinternational.ipo@in.mpms.mufg.com",
-    "replacement": "kevinclark@example.org"
+    "replacement": "keithcampbell@example.com"
   },
   "www.in.mpms.mufg.com": {
     "type": "URL",
     "original": "www.in.mpms.mufg.com",
-    "replacement": "https://wilson-jimenez.biz/"
+    "replacement": "http://www.french-weber.com/"
   },
-  "shanti gopalkrishnan sebi registration no": {
+  "shanti gopalkrishnan": {
     "type": "PERSON",
-    "original": "Shanti Gopalkrishnan SEBI Registration No",
-    "replacement": "James Padilla"
+    "original": "Shanti Gopalkrishnan",
+    "replacement": "Joshua Holland"
   },
   "inr000004058": {
     "type": "ORGANIZATION",
     "original": "INR000004058",
-    "replacement": "Hansen, Barnett and Gomez"
+    "replacement": "Serrano-Jones"
   },
   "www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognisedfpi=yes&intmid=10": {
     "type": "URL",
     "original": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=10",
-    "replacement": "https://www.smith-morse.com/"
-  },
-  "cin": {
-    "type": "ORGANIZATION",
-    "original": "CIN",
-    "replacement": "Patterson, Sullivan and Bowman"
+    "replacement": "http://curry.com/"
   },
   "u67190mh1999ptc118368": {
     "type": "IN_CIN",
     "original": "U67190MH1999PTC118368",
-    "replacement": "U47947FB6321IXX823108"
+    "replacement": "U71433JK5460AZE141797"
   },
-  "the offer escrow collection bank hdfc bank limited": {
+  "hdfc bank limited": {
     "type": "ORGANIZATION",
-    "original": "the Offer Escrow Collection Bank HDFC Bank Limited",
-    "replacement": "Davis-Richard"
+    "original": "HDFC Bank Limited",
+    "replacement": "Navarro-Munoz"
   },
   "fig-ops department": {
     "type": "ORGANIZATION",
     "original": "FIG-OPS Department",
-    "replacement": "Graham Group"
-  },
-  "kanjurmarg": {
-    "type": "PERSON",
-    "original": "Kanjurmarg",
-    "replacement": "Jennifer Collins"
+    "replacement": "Davis Ltd"
   },
   "+91 22 30752929": {
     "type": "PHONE_NUMBER",
     "original": "+91 22 30752929",
-    "replacement": "335-421-8188x35523"
+    "replacement": "001-990-649-0278"
   },
   "+91 22 30752928": {
     "type": "PHONE_NUMBER",
     "original": "+91 22 30752928",
-    "replacement": "732-792-1277x997"
+    "replacement": "(796)371-7565"
   },
   "siddharth.jadhav@hdfcbank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "siddharth.jadhav@hdfcbank.com",
-    "replacement": "scottharrison@example.net"
+    "replacement": "marksteele@example.com"
   },
   "sachin.gawade@hdfcbank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "sachin.gawade@hdfcbank.com",
-    "replacement": "laura90@example.com"
+    "replacement": "jcervantes@example.org"
   },
   "eric.bacha@hdfcbank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "eric.bacha@hdfcbank.com",
-    "replacement": "collinsshannon@example.org"
+    "replacement": "qmiller@example.com"
   },
   "tushar.gavankar@hdfcbank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "tushar.gavankar@hdfcbank.com",
-    "replacement": "marie11@example.net"
+    "replacement": "cordovarichard@example.net"
   },
   "pravin.teli2@hdfcbank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "pravin.teli2@hdfcbank.com",
-    "replacement": "jford@example.net"
+    "replacement": "sandovalamy@example.com"
   },
   "www.hdfcbank.com": {
     "type": "URL",
     "original": "www.hdfcbank.com",
-    "replacement": "http://pearson.com/"
+    "replacement": "http://www.cox.com/"
   },
   "eric bacha/": {
     "type": "PERSON",
     "original": "Eric Bacha/",
-    "replacement": "Joanna Shepherd"
+    "replacement": "Joshua Pennington"
   },
   "pravin teli/": {
     "type": "PERSON",
     "original": "Pravin Teli/",
-    "replacement": "Vickie Miller"
+    "replacement": "Michael Martinez"
   },
   "siddharth jadhav/ tushar gavankar": {
     "type": "PERSON",
     "original": "Siddharth Jadhav/ Tushar Gavankar",
-    "replacement": "Amanda Zimmerman"
+    "replacement": "Lisa Allen"
   },
   "l65920mh1994plc080618": {
     "type": "IN_CIN",
     "original": "L65920MH1994PLC080618",
-    "replacement": "U67595BF6962TOV454803"
+    "replacement": "U30758QA7684EZV583863"
   },
   "icici bank limited": {
     "type": "ORGANIZATION",
     "original": "ICICI Bank Limited",
-    "replacement": "Harper, Mccormick and Holland"
+    "replacement": "Holland and Sons"
   },
   "capital market division": {
     "type": "ORGANIZATION",
     "original": "Capital Market Division",
-    "replacement": "Rivera PLC"
-  },
-  "5th floor": {
-    "type": "ORGANIZATION",
-    "original": "5th Floor",
-    "replacement": "Hughes, King and York"
+    "replacement": "Cantu-Carter"
   },
   "022-68052182": {
     "type": "PHONE_NUMBER",
     "original": "022-68052182",
-    "replacement": "+1-625-819-2546x291"
+    "replacement": "001-446-377-3782x639"
   },
   "ipocmg@icicibank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "Ipocmg@icicibank.com",
-    "replacement": "lisa81@example.net"
+    "replacement": "kendra65@example.net"
   },
   "www.icicibank.com": {
     "type": "URL",
     "original": "www.icicibank.com",
-    "replacement": "https://cox.com/"
+    "replacement": "https://www.barber-monroe.org/"
   },
   "varun badai": {
     "type": "PERSON",
     "original": "Varun Badai",
-    "replacement": "Ralph Lee"
+    "replacement": "Mrs. Brittany Ryan MD"
   },
   "l65190gj1994plc021012": {
     "type": "IN_CIN",
     "original": "L65190GJ1994PLC021012",
-    "replacement": "U28030IP2657ACM652108"
+    "replacement": "U82340NT6272TZM501574"
   },
   "self-certified syndicate banks": {
     "type": "ORGANIZATION",
     "original": "Self-Certified Syndicate Banks",
-    "replacement": "Stanley PLC"
+    "replacement": "Chase Group"
   },
   "scsbs": {
     "type": "ORGANIZATION",
     "original": "SCSBs",
-    "replacement": "Harper and Sons"
+    "replacement": "Flores Group"
   },
   "http://www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognised=yes,": {
     "type": "URL",
     "original": "http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes,",
-    "replacement": "http://www.wise.info/"
-  },
-  "the designated scsb branches": {
-    "type": "ORGANIZATION",
-    "original": "the Designated SCSB Branches",
-    "replacement": "Jenkins Ltd"
+    "replacement": "https://sparks.com/"
   },
   "syndicate/sub syndicate": {
     "type": "ORGANIZATION",
     "original": "Syndicate/Sub Syndicate",
-    "replacement": "Young, Wallace and Mitchell"
-  },
-  "rta": {
-    "type": "ORGANIZATION",
-    "original": "RTA",
-    "replacement": "Bowers, Young and Allen"
-  },
-  "cdp": {
-    "type": "ORGANIZATION",
-    "original": "CDP",
-    "replacement": "Mckee-Lee"
+    "replacement": "Shaw PLC"
   },
   "application forms": {
     "type": "ORGANIZATION",
     "original": "Application\tForms",
-    "replacement": "Valentine, Joyce and Murray"
+    "replacement": "Kane-Sawyer"
   },
   "https://www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognisedfpi=yes&intmid=34,": {
     "type": "URL",
     "original": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=34,",
-    "replacement": "https://rose.org/"
-  },
-  "upi mechanism": {
-    "type": "ORGANIZATION",
-    "original": "UPI Mechanism",
-    "replacement": "Salas Inc"
+    "replacement": "https://www.lozano.com/"
   },
   "https://www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognisedfpi=yes&intmid=40": {
     "type": "URL",
     "original": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=40",
-    "replacement": "https://villa.com/"
+    "replacement": "http://morgan-schwartz.com/"
   },
   "https://www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognisedfpi=yes&intmid=43,": {
     "type": "URL",
     "original": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43,",
-    "replacement": "https://www.nelson.com/"
+    "replacement": "https://sims-clay.info/"
   },
   "www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognised=yes&intmid=35,": {
     "type": "URL",
     "original": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes&intmId=35,",
-    "replacement": "https://www.velasquez.com/"
-  },
-  "specified locations": {
-    "type": "ORGANIZATION",
-    "original": "Specified Locations",
-    "replacement": "Brown-Shaw"
+    "replacement": "http://www.welch.com/"
   },
   "www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognised=yes&intmid=35": {
     "type": "URL",
     "original": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes&intmId=35",
-    "replacement": "http://brooks.com/"
-  },
-  "the broker centres": {
-    "type": "ORGANIZATION",
-    "original": "the Broker Centres",
-    "replacement": "Combs Ltd"
+    "replacement": "http://hodges.com/"
   },
   "www.bseindia.com": {
     "type": "URL",
     "original": "www.bseindia.com",
-    "replacement": "https://www.johnson.com/"
+    "replacement": "https://www.evans.com/"
   },
   "www.nseindia.com": {
     "type": "URL",
     "original": "www.nseindia.com",
-    "replacement": "https://smith.com/"
-  },
-  "share transfer agents": {
-    "type": "ORGANIZATION",
-    "original": "Share Transfer Agents",
-    "replacement": "Bentley, Lynch and Henderson"
+    "replacement": "https://jordan-sanchez.biz/"
   },
   "www.bseindia.com/static/markets/publicissues/rtadp.aspx?": {
     "type": "URL",
     "original": "www.bseindia.com/Static/Markets/PublicIssues/RtaDp.aspx?",
-    "replacement": "https://www.martinez-allen.org/"
+    "replacement": "http://www.miller.org/"
   },
   "www.nseindia.com/products/content/equities/ipos/asba_procedures.htm,": {
     "type": "URL",
     "original": "www.nseindia.com/products/content/equities/ipos/asba_procedures.htm,",
-    "replacement": "https://www.copeland.org/"
-  },
-  "the designated cdp locations": {
-    "type": "ORGANIZATION",
-    "original": "the Designated CDP Locations",
-    "replacement": "Smith, Robertson and Allen"
+    "replacement": "http://thomas.com/"
   },
   "https://www.bseindia.com/static/publicissues/rtadp.aspx": {
     "type": "URL",
     "original": "https://www.bseindia.com/Static/PublicIssues/RtaDp.aspx",
-    "replacement": "http://smith-gomez.org/"
+    "replacement": "http://byrd-moore.info/"
   },
   "https://www.nseindia.com/products/content/equities/ipos/asba_procedures.htm,": {
     "type": "URL",
     "original": "https://www.nseindia.com/products/content/equities/ipos/asba_procedures.htm,",
-    "replacement": "https://www.barnett.net/"
+    "replacement": "https://hayden.com/"
   },
   "llp": {
     "type": "ORGANIZATION",
     "original": "LLP",
-    "replacement": "Romero, Mcneil and Spencer"
+    "replacement": "Kidd Group"
   },
   "kanj & co. llp": {
     "type": "ORGANIZATION",
     "original": "Kanj & Co. LLP",
-    "replacement": "Marks-Williams"
-  },
-  "gopal house": {
-    "type": "PERSON",
-    "original": "Gopal House",
-    "replacement": "James Burgess"
+    "replacement": "Young PLC"
   },
   "parag.pansare@kirtanepandit.com": {
     "type": "EMAIL_ADDRESS",
     "original": "parag.pansare@kirtanepandit.com",
-    "replacement": "kristina53@example.net"
+    "replacement": "bailey40@example.net"
   },
   "+ 91 (20) 6729 5100": {
     "type": "PHONE_NUMBER",
     "original": "+ 91 (20) 6729 5100",
-    "replacement": "+1-319-952-0585x27722"
+    "replacement": "(640)490-9743x9533"
   },
   "citibank n.a.": {
     "type": "ORGANIZATION",
     "original": "Citibank N.A.",
-    "replacement": "Carter Inc"
+    "replacement": "Davis, Burton and Williams"
   },
-  "koregaon park": {
+  "koregaon park, pune": {
     "type": "LOCATION",
-    "original": "Koregaon Park",
-    "replacement": "4868 King Terrace, West Michael, WI 06766"
+    "original": "Koregaon Park, Pune",
+    "replacement": "521 Murphy Mall, East David, ND 48454"
   },
   "+91 20 6606 4494": {
     "type": "PHONE_NUMBER",
     "original": "+91 20 6606 4494",
-    "replacement": "+1-754-615-6676x5277"
+    "replacement": "784.324.7451x71236"
+  },
+  "hitesh ramani": {
+    "type": "PERSON",
+    "original": "Hitesh Ramani",
+    "replacement": "Alexis Herrera"
   },
   "http://commercialbanking.citibank.com": {
     "type": "URL",
     "original": "http://commercialbanking.citibank.com",
-    "replacement": "http://jordan.net/"
+    "replacement": "https://curry.com/"
   },
   "hitesh.ramani@citi.com": {
     "type": "EMAIL_ADDRESS",
     "original": "hitesh.ramani@citi.com",
-    "replacement": "manuel15@example.net"
+    "replacement": "leonardthomas@example.net"
   },
   "export-import bank of india": {
     "type": "ORGANIZATION",
     "original": "Export-Import Bank of India",
-    "replacement": "Parker-Morrison"
+    "replacement": "Murphy, Bishop and Holland"
   },
   "4th floor": {
     "type": "ORGANIZATION",
     "original": "4th Floor",
-    "replacement": "Jackson-Wallace"
+    "replacement": "Colon, Blankenship and Turner"
   },
   "bhandarkar": {
     "type": "PERSON",
     "original": "Bhandarkar",
-    "replacement": "Nicholas Buck"
-  },
-  "shivaji nagar": {
-    "type": "PERSON",
-    "original": "Shivaji Nagar",
-    "replacement": "Jessica Fowler"
+    "replacement": "Charles Shah"
   },
   "+91 20 2640 3100": {
     "type": "PHONE_NUMBER",
     "original": "+91 20 2640 3100",
-    "replacement": "9162582029"
+    "replacement": "471-813-8267x5869"
   },
   "chitra raste": {
     "type": "PERSON",
     "original": "Chitra Raste",
-    "replacement": "David Brewer"
+    "replacement": "Sandra Gilbert"
   },
   "www.eximbankindia.in/": {
     "type": "URL",
     "original": "www.eximbankindia.in/",
-    "replacement": "https://johnson.com/"
+    "replacement": "https://www.wood.com/"
   },
   "pro@eximbankindia.in": {
     "type": "EMAIL_ADDRESS",
     "original": "pro@eximbankindia.in",
-    "replacement": "scott19@example.org"
+    "replacement": "pollardmichael@example.net"
   },
   "indusind bank limited": {
     "type": "ORGANIZATION",
     "original": "IndusInd Bank Limited",
-    "replacement": "Richardson, Edwards and Ramirez"
+    "replacement": "Brown-Hill"
   },
   "+91-20-26234000": {
     "type": "PHONE_NUMBER",
     "original": "+91-20-26234000",
-    "replacement": "602-978-6814"
+    "replacement": "471-539-0053"
+  },
+  "sharmila joshi": {
+    "type": "PERSON",
+    "original": "Sharmila Joshi",
+    "replacement": "Phillip Clark"
   },
   "www.indusind.com/": {
     "type": "URL",
     "original": "www.indusind.com/",
-    "replacement": "http://hendricks.com/"
+    "replacement": "http://www.schroeder-kramer.org/"
   },
   "sharmila.joshi@indusind.com": {
     "type": "EMAIL_ADDRESS",
     "original": "sharmila.joshi@indusind.com",
-    "replacement": "tthompson@example.com"
+    "replacement": "ramireztracey@example.org"
   },
   "cbg": {
     "type": "ORGANIZATION",
     "original": "CBG",
-    "replacement": "Cochran LLC"
+    "replacement": "King, Thompson and Guerrero"
   },
   "3rd floor": {
     "type": "ORGANIZATION",
     "original": "3rd Floor",
-    "replacement": "Reed, Brown and Daniels"
+    "replacement": "Anderson LLC"
   },
   "satguru house": {
     "type": "ORGANIZATION",
     "original": "Satguru House",
-    "replacement": "York-Joseph"
-  },
-  "tanishq showroom": {
-    "type": "PERSON",
-    "original": "Tanishq Showroom",
-    "replacement": "Marcia Leon"
+    "replacement": "Chapman Inc"
   },
   "91 8879770456": {
     "type": "PHONE_NUMBER",
     "original": "91 8879770456",
-    "replacement": "431.332.3705x89578"
+    "replacement": "(940)726-8117"
   },
   "cherag gyara": {
     "type": "PERSON",
     "original": "Cherag Gyara",
-    "replacement": "James Love"
+    "replacement": "Ashley Gordon"
   },
   "cherag.gyara@icicibank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "cherag.gyara@icicibank.com",
-    "replacement": "xfox@example.com"
+    "replacement": "acostaregina@example.net"
   },
   "+91 20 6769 4648": {
     "type": "PHONE_NUMBER",
     "original": "+91 20 6769 4648",
-    "replacement": "001-412-451-7785"
+    "replacement": "447.300.7661x77115"
   },
-  "shukla": {
+  "manisha shukla": {
     "type": "PERSON",
-    "original": "Shukla",
-    "replacement": "Betty Shaw"
+    "original": "Manisha Shukla",
+    "replacement": "Marcus Richards"
   },
   "manisha.shukla@hdfcbank.com": {
     "type": "EMAIL_ADDRESS",
     "original": "manisha.shukla@hdfcbank.com",
-    "replacement": "guerraapril@example.com"
+    "replacement": "oscar98@example.com"
   },
   "state bank of india": {
     "type": "ORGANIZATION",
     "original": "State Bank of India",
-    "replacement": "Martin Ltd"
+    "replacement": "Wagner-Jordan"
   },
   "industrial finance branch": {
     "type": "ORGANIZATION",
     "original": "Industrial Finance Branch",
-    "replacement": "Reed PLC"
-  },
-  "tara chambers": {
-    "type": "PERSON",
-    "original": "Tara Chambers",
-    "replacement": "Sarah King"
+    "replacement": "Wilson, Pena and Rich"
   },
   "+91 20 2561 8211": {
     "type": "PHONE_NUMBER",
     "original": "+91 20 2561 8211",
-    "replacement": "+1-484-724-9818x2992"
+    "replacement": "+1-836-373-6576"
+  },
+  "tushar wakhele": {
+    "type": "PERSON",
+    "original": "Tushar Wakhele",
+    "replacement": "Erik Scott"
   },
   "www.sbi.co.in": {
     "type": "URL",
     "original": "www.sbi.co.in",
-    "replacement": "http://www.williams.org/"
+    "replacement": "http://davis.com/"
   },
   "rm6.ifbpune@sbi.co.in": {
     "type": "EMAIL_ADDRESS",
     "original": "rm6.ifbpune@sbi.co.in",
-    "replacement": "debra96@example.net"
+    "replacement": "vdavis@example.com"
   },
   "the federal bank limited ground floor": {
     "type": "ORGANIZATION",
     "original": "The Federal Bank Limited Ground Floor",
-    "replacement": "Johnson, Small and Gardner"
+    "replacement": "Hawkins PLC"
   },
   "sancheti hospital shivajinagar": {
     "type": "ORGANIZATION",
     "original": "Sancheti Hospital Shivajinagar",
-    "replacement": "Frye, Webb and Ballard"
+    "replacement": "Hoffman, Santiago and Jenkins"
   },
   "91 91586 40360": {
     "type": "PHONE_NUMBER",
     "original": "91 91586 40360",
-    "replacement": "+1-464-771-0276x77359"
+    "replacement": "+1-360-749-4519x83273"
   },
   "ashish mathew pulloor": {
     "type": "PERSON",
     "original": "Ashish Mathew Pulloor",
-    "replacement": "Emma Travis"
+    "replacement": "Holly Farmer"
   },
   "www.federalbank.co.in": {
     "type": "URL",
     "original": "www.federalbank.co.in",
-    "replacement": "https://hodges.net/"
+    "replacement": "http://villegas.net/"
   },
   "ashishmp@federalbank.co.in": {
     "type": "EMAIL_ADDRESS",
     "original": "ashishmp@federalbank.co.in",
-    "replacement": "floressteven@example.com"
+    "replacement": "lynchdiane@example.net"
   },
   "bajaj finance limited": {
     "type": "ORGANIZATION",
     "original": "Bajaj Finance Limited",
-    "replacement": "Wright-Davis"
+    "replacement": "Johnson-Nelson"
   },
   "bkc": {
     "type": "ORGANIZATION",
     "original": "BKC",
-    "replacement": "Dougherty-Lin"
+    "replacement": "Dorsey-Bell"
   },
   "mumbai maharashtra india": {
     "type": "ORGANIZATION",
     "original": "Mumbai Maharashtra India",
-    "replacement": "Wright-Grimes"
+    "replacement": "Kane PLC"
   },
   "+91 20 7157 6403": {
     "type": "PHONE_NUMBER",
     "original": "+91 20 7157 6403",
-    "replacement": "(959)653-2787"
+    "replacement": "+1-661-720-1836x67525"
   },
   "anand soni": {
     "type": "PERSON",
     "original": "Anand Soni",
-    "replacement": "Brandon Long MD"
+    "replacement": "Latoya Miller"
   },
   "www.bajajfinance.com": {
     "type": "URL",
     "original": "www.bajajfinance.com",
-    "replacement": "http://www.gomez.info/"
+    "replacement": "http://www.webster.com/"
   },
   "anand.soni@bajajfinserv.in": {
     "type": "EMAIL_ADDRESS",
     "original": "anand.soni@bajajfinserv.in",
-    "replacement": "amanda16@example.org"
-  },
-  "monitoring agency": {
-    "type": "ORGANIZATION",
-    "original": "Monitoring Agency",
-    "replacement": "Luna-Gallagher"
+    "replacement": "scott67@example.net"
   },
   "green shoe option": {
     "type": "ORGANIZATION",
     "original": "Green Shoe Option",
-    "replacement": "Williams-Williams"
-  },
-  "the draft red herring prospectus": {
-    "type": "ORGANIZATION",
-    "original": "the Draft Red Herring Prospectus",
-    "replacement": "Lee, Tran and Jones"
+    "replacement": "Perry-Lewis"
   },
   "https://siportal.sebi.gov.in": {
     "type": "URL",
     "original": "https://siportal.sebi.gov.in",
-    "replacement": "https://becker.biz/"
-  },
-  "sebi icdr master circular": {
-    "type": "ORGANIZATION",
-    "original": "SEBI ICDR Master Circular",
-    "replacement": "Norton-Morgan"
+    "replacement": "http://rodriguez-gregory.org/"
   },
   "securities and exchange board of india": {
     "type": "ORGANIZATION",
     "original": "Securities and Exchange Board of India",
-    "replacement": "Fischer-Gonzalez"
+    "replacement": "Rose-Parker"
   },
   "corporation finance department division of issues": {
     "type": "ORGANIZATION",
     "original": "Corporation Finance Department Division of Issues",
-    "replacement": "Morales, Williams and Williams"
-  },
-  "listing sebi bhavan": {
-    "type": "PERSON",
-    "original": "Listing SEBI Bhavan",
-    "replacement": "Regina Stone"
+    "replacement": "Foster PLC"
   },
   "bandra": {
     "type": "LOCATION",
     "original": "Bandra",
-    "replacement": "9526 Wheeler Parkways, Ericksonport, NJ 02681"
+    "replacement": "3244 Wilson Parks, Thompsonfurt, ND 92732"
   },
   "financial express": {
     "type": "ORGANIZATION",
     "original": "Financial Express",
-    "replacement": "Rivera-Rodriguez"
+    "replacement": "Mason Ltd"
   },
   "hindi": {
     "type": "ORGANIZATION",
     "original": "Hindi",
-    "replacement": "Silva-Robles"
+    "replacement": "Jones-Hensley"
   },
   "loksatta": {
     "type": "ORGANIZATION",
     "original": "Loksatta",
-    "replacement": "Wiggins, Soto and Carlson"
+    "replacement": "Graham Group"
   },
   "marathi": {
     "type": "ORGANIZATION",
     "original": "Marathi",
-    "replacement": "Coffey-Patton"
+    "replacement": "Atkins PLC"
   },
-  "the book building process": {
+  "the retail individual investors": {
     "type": "ORGANIZATION",
-    "original": "the Book Building Process",
-    "replacement": "Lane, Griffith and Silva"
-  },
-  "brlm": {
-    "type": "ORGANIZATION",
-    "original": "BRLM",
-    "replacement": "Warren Ltd"
-  },
-  "the underwriting agreement": {
-    "type": "ORGANIZATION",
-    "original": "The Underwriting Agreement",
-    "replacement": "Hampton, James and Underwood"
+    "original": "the Retail Individual Investors",
+    "replacement": "Berry-Mckinney"
   },
   "the stock exchange(s": {
     "type": "ORGANIZATION",
     "original": "the Stock Exchange(s",
-    "replacement": "Johnson Ltd"
+    "replacement": "Roberts-Sullivan"
   },
   "our memorandum of association": {
     "type": "ORGANIZATION",
     "original": "our Memorandum of Association",
-    "replacement": "Lee Group"
+    "replacement": "Jackson-Meza"
   },
   "baner pune": {
     "type": "LOCATION",
     "original": "Baner Pune",
-    "replacement": "3689 Salas Street, Lake Devinborough, OH 43105"
+    "replacement": "61369 Warren Locks Suite 535, North William, DE 70048"
   },
   "sarthak malvadkar company": {
     "type": "ORGANIZATION",
     "original": "Sarthak Malvadkar Company",
-    "replacement": "Mendoza, Bennett and Frye"
-  },
-  "the offer to public": {
-    "type": "ORGANIZATION",
-    "original": "THE OFFER TO PUBLIC",
-    "replacement": "Barr-Peterson"
+    "replacement": "Lee, Parsons and Bell"
   },
   "₹4,200.00 million": {
     "type": "ORGANIZATION",
     "original": "₹4,200.00 million",
-    "replacement": "Lowe-Dillon"
+    "replacement": "Briggs, Young and Thomas"
   },
   "qualified institutional buyers": {
     "type": "ORGANIZATION",
     "original": "Qualified Institutional Buyers",
-    "replacement": "Schneider, Steele and Bishop"
-  },
-  "the floor price": {
-    "type": "ORGANIZATION",
-    "original": "The Floor Price",
-    "replacement": "Bernard LLC"
-  },
-  "cap price": {
-    "type": "PERSON",
-    "original": "Cap Price",
-    "replacement": "Courtney Dudley"
+    "replacement": "Thompson and Sons"
   },
   "the securities and exchange board": {
     "type": "ORGANIZATION",
     "original": "the Securities and Exchange Board",
-    "replacement": "Wise-Bush"
+    "replacement": "Jones, Bean and Burton"
   },
   "issuer": {
     "type": "ORGANIZATION",
     "original": "ISSUER",
-    "replacement": "Bush, Stewart and Bailey"
+    "replacement": "Webster-Wolf"
   },
   "the bse limited": {
     "type": "ORGANIZATION",
     "original": "the BSE Limited",
-    "replacement": "Hill, Martinez and Rhodes"
-  },
-  "bse": {
-    "type": "ORGANIZATION",
-    "original": "BSE",
-    "replacement": "Huang-Foster"
+    "replacement": "Maldonado-Macias"
   },
   "national stock exchange of india limited": {
     "type": "ORGANIZATION",
     "original": "National Stock Exchange of India Limited",
-    "replacement": "Blevins-Ballard"
+    "replacement": "Reid, Weber and Lin"
   },
-  "the “stock exchanges": {
+  "wealth management limited": {
     "type": "ORGANIZATION",
-    "original": "the “Stock Exchanges",
-    "replacement": "Williams-Moses"
-  },
-  "nuvama": {
-    "type": "ORGANIZATION",
-    "original": "Nuvama",
-    "replacement": "Reed Group"
+    "original": "Wealth Management Limited",
+    "replacement": "Stewart, Gonzales and Harrison"
   },
   "+91 22 4009 4400": {
     "type": "PHONE_NUMBER",
     "original": "+91 22 4009 4400",
-    "replacement": "+1-547-533-8484x2199"
+    "replacement": "+1-744-690-5814x7700"
   },
-  "icici": {
+  "securities limited": {
     "type": "ORGANIZATION",
-    "original": "ICICI",
-    "replacement": "Santiago PLC"
+    "original": "Securities Limited",
+    "replacement": "Newman Inc"
   },
   "closes on(2": {
     "type": "ORGANIZATION",
     "original": "CLOSES ON(2",
-    "replacement": "Little Inc"
+    "replacement": "Wheeler, Cruz and Carpenter"
   },
   "everest": {
     "type": "ORGANIZATION",
     "original": "EVEREST",
-    "replacement": "Gutierrez Ltd"
+    "replacement": "Huang, Cole and Pacheco"
   },
   "₹475.00 million": {
     "type": "ORGANIZATION",
     "original": "₹475.00 MILLION",
-    "replacement": "Garcia-Townsend"
+    "replacement": "Lopez, Jacobs and Mason"
   },
   "national daily newspaper": {
     "type": "ORGANIZATION",
     "original": "NATIONAL DAILY NEWSPAPER",
-    "replacement": "Oconnell and Sons"
+    "replacement": "Hayes LLC"
   },
   "pune edition": {
     "type": "ORGANIZATION",
     "original": "PUNE EDITION",
-    "replacement": "Delgado-Gilmore"
-  },
-  "the price band": {
-    "type": "ORGANIZATION",
-    "original": "the Price Band",
-    "replacement": "Woods-Gonzalez"
-  },
-  "working day": {
-    "type": "ORGANIZATION",
-    "original": "Working Day",
-    "replacement": "Morris-Brewer"
-  },
-  "designated intermediaries": {
-    "type": "ORGANIZATION",
-    "original": "Designated Intermediaries",
-    "replacement": "Pearson and Sons"
+    "replacement": "Miller, Lucas and Williams"
   },
   "the application supported by blocked amount": {
     "type": "ORGANIZATION",
     "original": "the Application Supported by Blocked Amount",
-    "replacement": "Rodgers, Jefferson and Johnson"
+    "replacement": "Kim, Gonzales and Mills"
   },
   "the self certified syndicate banks": {
     "type": "ORGANIZATION",
     "original": "the Self Certified Syndicate Banks",
-    "replacement": "Butler and Sons"
-  },
-  "nse": {
-    "type": "ORGANIZATION",
-    "original": "NSE",
-    "replacement": "Osborn Group"
+    "replacement": "Cox LLC"
   },
   "documents for inspection": {
     "type": "ORGANIZATION",
     "original": "Documents for Inspection",
-    "replacement": "Lopez-Curry"
+    "replacement": "Ortiz-Morgan"
   },
-  "appasaheb marathe marg": {
-    "type": "PERSON",
-    "original": "Appasaheb Marathe Marg",
-    "replacement": "Donna Johnson"
-  },
-  "prabhadevi": {
-    "type": "LOCATION",
-    "original": "Prabhadevi",
-    "replacement": "4788 Small Dale, Nelsonville, MA 21799"
+  "icici venture house": {
+    "type": "ORGANIZATION",
+    "original": "ICICI Venture House",
+    "replacement": "Williams, Mccoy and Cook"
   },
   "c-101,": {
     "type": "ORGANIZATION",
     "original": "C-101,",
-    "replacement": "Stevens, Scott and Lopez"
-  },
-  "bid/ offer period": {
-    "type": "ORGANIZATION",
-    "original": "BID/ OFFER PERIOD",
-    "replacement": "Rogers, Phillips and Craig"
-  },
-  "aoa/articles of association": {
-    "type": "ORGANIZATION",
-    "original": "AoA/Articles of Association",
-    "replacement": "Thompson Ltd"
-  },
-  "auditors/ statutory auditors": {
-    "type": "ORGANIZATION",
-    "original": "Auditors/ Statutory Auditors",
-    "replacement": "Wilcox-Robertson"
-  },
-  "board/ board of directors": {
-    "type": "ORGANIZATION",
-    "original": "Board/ Board of Directors",
-    "replacement": "Morales Inc"
+    "replacement": "Davis-Gregory"
   },
   "https://kshinternational.com/investor-relations/industry-report/": {
     "type": "URL",
     "original": "https://kshinternational.com/investor-relations/industry-report/",
-    "replacement": "http://www.morris-wright.com/"
-  },
-  "secretary/": {
-    "type": "ORGANIZATION",
-    "original": "Secretary/",
-    "replacement": "Young-Molina"
-  },
-  "csr committee/ corporate social responsibility committee": {
-    "type": "ORGANIZATION",
-    "original": "CSR Committee/ Corporate Social Responsibility Committee",
-    "replacement": "Turner-Sharp"
-  },
-  "director(s": {
-    "type": "ORGANIZATION",
-    "original": "Director(s",
-    "replacement": "Green LLC"
-  },
-  "rajesh branch": {
-    "type": "PERSON",
-    "original": "Rajesh Branch",
-    "replacement": "Amy Wilson"
-  },
-  "sangeeta branch": {
-    "type": "ORGANIZATION",
-    "original": "Sangeeta Branch",
-    "replacement": "Moore-Parks"
-  },
-  "rakhi branch": {
-    "type": "ORGANIZATION",
-    "original": "Rakhi Branch",
-    "replacement": "Carrillo, Vaughn and Fowler"
-  },
-  "rohit branch": {
-    "type": "ORGANIZATION",
-    "original": "Rohit Branch",
-    "replacement": "Richardson-Walker"
+    "replacement": "https://york.com/"
   },
   "ksh integrated logistics private limited": {
     "type": "ORGANIZATION",
     "original": "KSH Integrated Logistics Private Limited",
-    "replacement": "Mendoza Group"
-  },
-  "independent director(s": {
-    "type": "ORGANIZATION",
-    "original": "Independent Director(s",
-    "replacement": "Zhang, Brooks and Miles"
+    "replacement": "Miller-Alvarado"
   },
   "lalit muljibhai sarvaiya": {
     "type": "PERSON",
     "original": "Lalit Muljibhai Sarvaiya",
-    "replacement": "Nicole Pham"
-  },
-  "ipo": {
-    "type": "ORGANIZATION",
-    "original": "IPO",
-    "replacement": "Gill Ltd"
-  },
-  "moa/ memorandum of association": {
-    "type": "ORGANIZATION",
-    "original": "MoA/ Memorandum of Association",
-    "replacement": "Marks, Miller and Griffin"
-  },
-  "non-executive": {
-    "type": "ORGANIZATION",
-    "original": "Non-Executive",
-    "replacement": "Cox, Stark and Rodriguez"
-  },
-  "non-independent": {
-    "type": "ORGANIZATION",
-    "original": "Non-Independent",
-    "replacement": "Leach, Harris and Herrera"
+    "replacement": "Emily Douglas"
   },
   "regulation 2(1)(pp": {
     "type": "ORGANIZATION",
     "original": "Regulation 2(1)(pp",
-    "replacement": "Murphy PLC"
-  },
-  "chakan taluka-khed": {
-    "type": "PERSON",
-    "original": "Chakan Taluka-Khed",
-    "replacement": "Michael Love"
-  },
-  "registrar of companies/roc": {
-    "type": "ORGANIZATION",
-    "original": "Registrar of Companies/RoC",
-    "replacement": "Davis-Dixon"
+    "replacement": "Myers, Larson and Hurley"
   },
   "sangeeta ramprasad rai": {
     "type": "PERSON",
     "original": "Sangeeta Ramprasad Rai",
-    "replacement": "Jody Palmer"
-  },
-  "sm": {
-    "type": "ORGANIZATION",
-    "original": "SM",
-    "replacement": "Elliott-Hansen"
-  },
-  "stakeholders relationship committee": {
-    "type": "ORGANIZATION",
-    "original": "Stakeholders Relationship Committee",
-    "replacement": "Roman, Cummings and Foster"
+    "replacement": "James Conner"
   },
   "taluka panvel": {
     "type": "PERSON",
     "original": "Taluka Panvel",
-    "replacement": "Nichole Lane"
+    "replacement": "Meagan Calderon"
   },
   "chakan industrial area, phase ii": {
     "type": "ORGANIZATION",
     "original": "Chakan Industrial Area, Phase II",
-    "replacement": "Henderson Ltd"
-  },
-  "village khalumbre": {
-    "type": "LOCATION",
-    "original": "Village Khalumbre",
-    "replacement": "70462 Katie Stream, Brooksfurt, NV 49980"
-  },
-  "slip": {
-    "type": "PERSON",
-    "original": "Slip",
-    "replacement": "Michael Stanley"
-  },
-  "the bid cum application form": {
-    "type": "ORGANIZATION",
-    "original": "the Bid cum Application Form",
-    "replacement": "Anderson, Dalton and Wilson"
-  },
-  "allot/ allotment/ allotted": {
-    "type": "ORGANIZATION",
-    "original": "Allot/ Allotment/ Allotted",
-    "replacement": "Long, Anderson and Irwin"
-  },
-  "allotted": {
-    "type": "ORGANIZATION",
-    "original": "Allotted",
-    "replacement": "Avila LLC"
-  },
-  "the qib portion": {
-    "type": "ORGANIZATION",
-    "original": "the QIB Portion",
-    "replacement": "Nunez-Stephens"
-  },
-  "scsb": {
-    "type": "ORGANIZATION",
-    "original": "SCSB",
-    "replacement": "Gray, Hall and Murray"
-  },
-  "the refund bank": {
-    "type": "LOCATION",
-    "original": "the Refund Bank",
-    "replacement": "106 John Cliff, New Arthurton, IA 97565"
-  },
-  "the public offer account bank": {
-    "type": "ORGANIZATION",
-    "original": "the Public Offer Account Bank",
-    "replacement": "Morales and Sons"
-  },
-  "the asba forms": {
-    "type": "ORGANIZATION",
-    "original": "the ASBA Forms",
-    "replacement": "Robinson, Shields and Brown"
-  },
-  "broker centres for registered brokers": {
-    "type": "ORGANIZATION",
-    "original": "Broker Centres for Registered Brokers",
-    "replacement": "Holder, Young and Hendricks"
-  },
-  "designated rta locations": {
-    "type": "ORGANIZATION",
-    "original": "Designated RTA Locations",
-    "replacement": "Flores, Harper and Chambers"
-  },
-  "schedule xiii": {
-    "type": "PERSON",
-    "original": "Schedule XIII",
-    "replacement": "Eric Thomas"
-  },
-  "upi circulars": {
-    "type": "ORGANIZATION",
-    "original": "UPI Circulars",
-    "replacement": "Boyd, Gutierrez and Hill"
-  },
-  "depositories": {
-    "type": "ORGANIZATION",
-    "original": "Depositories",
-    "replacement": "Fry, Hobbs and Buck"
+    "replacement": "Osborn, Gaines and Davis"
   },
   "cir/cfd": {
     "type": "ORGANIZATION",
     "original": "CIR/CFD",
-    "replacement": "Shelton, Peters and Williams"
+    "replacement": "Henderson, Cox and Cox"
+  },
+  "retail individual investors bidding": {
+    "type": "ORGANIZATION",
+    "original": "Retail Individual Investors Bidding",
+    "replacement": "Bean LLC"
   },
   "the collecting depository participants": {
     "type": "ORGANIZATION",
     "original": "the Collecting Depository Participants",
-    "replacement": "David-Powers"
-  },
-  "upi mandate": {
-    "type": "ORGANIZATION",
-    "original": "UPI Mandate",
-    "replacement": "Flores, Butler and Hernandez"
+    "replacement": "Lee-Cooke"
   },
   "sub-syndicate": {
     "type": "ORGANIZATION",
     "original": "sub-Syndicate",
-    "replacement": "White-Medina"
+    "replacement": "Jones Inc"
   },
   "www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognised=yes": {
     "type": "URL",
     "original": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes",
-    "replacement": "http://www.mathews-thomas.info/"
+    "replacement": "http://anderson.org/"
   },
   "neft/rtgs/nach": {
     "type": "ORGANIZATION",
     "original": "NEFT/RTGS/NACH",
-    "replacement": "Hart Group"
-  },
-  "the general information document": {
-    "type": "ORGANIZATION",
-    "original": "The General Information Document",
-    "replacement": "Moreno, Price and Scott"
+    "replacement": "Griffith Inc"
   },
   "sebi/ho/cfd/dil1/cir/p/2020/37": {
     "type": "ORGANIZATION",
     "original": "SEBI/HO/CFD/DIL1/CIR/P/2020/37",
-    "replacement": "Lucas-Nielsen"
-  },
-  "gsm": {
-    "type": "ORGANIZATION",
-    "original": "GSM",
-    "replacement": "Davis-Hardy"
+    "replacement": "Diaz-Ball"
   },
   "the insurance regulatory and development authority of india": {
     "type": "ORGANIZATION",
     "original": "the Insurance Regulatory and Development Authority of India",
-    "replacement": "Williams Group"
-  },
-  "non-institutional investors/": {
-    "type": "ORGANIZATION",
-    "original": "Non-Institutional Investors/",
-    "replacement": "Jacobs, Williams and Jones"
-  },
-  "institutional investors": {
-    "type": "ORGANIZATION",
-    "original": "Institutional Investors",
-    "replacement": "Ramsey, Hansen and Mendoza"
-  },
-  "non-resident": {
-    "type": "ORGANIZATION",
-    "original": "Non-Resident",
-    "replacement": "Turner-Stout"
-  },
-  "fema": {
-    "type": "ORGANIZATION",
-    "original": "FEMA",
-    "replacement": "Giles Ltd"
-  },
-  "the offer proceeds": {
-    "type": "ORGANIZATION",
-    "original": "the Offer Proceeds",
-    "replacement": "Burgess Group"
-  },
-  "the pension fund regulatory": {
-    "type": "ORGANIZATION",
-    "original": "the Pension Fund Regulatory",
-    "replacement": "Dominguez Ltd"
+    "replacement": "Bishop-Goodwin"
   },
   "development authority act": {
     "type": "ORGANIZATION",
     "original": "Development Authority Act",
-    "replacement": "Sanders and Sons"
-  },
-  "corrigenda": {
-    "type": "PERSON",
-    "original": "corrigenda",
-    "replacement": "Patricia James"
-  },
-  "bid amounts": {
-    "type": "ORGANIZATION",
-    "original": "Bid Amounts",
-    "replacement": "Wong, Parker and Ward"
-  },
-  "red herring prospectus/": {
-    "type": "ORGANIZATION",
-    "original": "Red Herring Prospectus/",
-    "replacement": "Owens-Lang"
-  },
-  "working days": {
-    "type": "ORGANIZATION",
-    "original": "Working Days",
-    "replacement": "Harrison, Franco and Rocha"
-  },
-  "circular": {
-    "type": "PERSON",
-    "original": "Circular",
-    "replacement": "Jason Hart"
+    "replacement": "Young-Allen"
   },
   "cir/cfd/14/2012": {
     "type": "ORGANIZATION",
     "original": "CIR/CFD/14/2012",
-    "replacement": "Figueroa Inc"
-  },
-  "rtas/registrar and": {
-    "type": "ORGANIZATION",
-    "original": "RTAs/Registrar and",
-    "replacement": "Tran-Silva"
+    "replacement": "Mckee-Lee"
   },
   "karta": {
     "type": "ORGANIZATION",
     "original": "Karta",
-    "replacement": "Butler, Hernandez and Rivera"
+    "replacement": "Valentine, Joyce and Murray"
   },
   "www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognisedfpi=yes&intmid=34": {
     "type": "URL",
     "original": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=34",
-    "replacement": "https://www.pierce-harding.com/"
+    "replacement": "https://rose.org/"
   },
   "www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognisedfpi=yes&intmid=35,": {
     "type": "URL",
     "original": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35,",
-    "replacement": "https://may.com/"
+    "replacement": "http://davidson.net/"
   },
   "www.sebi.gov.in/sebiweb/other/otheraction.do?dorecognisedfpi=yes&intmid=40": {
     "type": "URL",
     "original": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=40",
-    "replacement": "http://www.payne.com/"
-  },
-  "the share escrow agent": {
-    "type": "ORGANIZATION",
-    "original": "the Share Escrow Agent",
-    "replacement": "Johnson, Bradford and Landry"
-  },
-  "allottees": {
-    "type": "ORGANIZATION",
-    "original": "Allottees",
-    "replacement": "Williams, Smith and Taylor"
-  },
-  "npci": {
-    "type": "ORGANIZATION",
-    "original": "NPCI",
-    "replacement": "Hall, Mann and Smith"
-  },
-  "stt": {
-    "type": "ORGANIZATION",
-    "original": "STT",
-    "replacement": "Bryant, Brown and Little"
-  },
-  "nbfc-si": {
-    "type": "ORGANIZATION",
-    "original": "NBFC-SI",
-    "replacement": "Durham, Hopkins and Smith"
+    "replacement": "http://www.miller-martin.info/"
   },
   "unified payments interface": {
     "type": "ORGANIZATION",
     "original": "Unified Payments Interface",
-    "replacement": "Arnold, Smith and Moreno"
-  },
-  "upi bidder(s": {
-    "type": "ORGANIZATION",
-    "original": "UPI Bidder(s",
-    "replacement": "Nichols-Mitchell"
+    "replacement": "Hernandez, Kim and Potts"
   },
   "sebi/ho/cfd/dil2/cir/p/2019/85": {
     "type": "ORGANIZATION",
     "original": "SEBI/HO/CFD/DIL2/CIR/P/2019/85",
-    "replacement": "Li, Craig and Drake"
+    "replacement": "Velasquez LLC"
   },
   "sebi/ho/mirsd/pod-1/p/cir/2024/37": {
     "type": "ORGANIZATION",
     "original": "SEBI/HO/MIRSD/POD-1/P/CIR/2024/37",
-    "replacement": "Rodriguez Inc"
+    "replacement": "Perry Group"
   },
   "20220803-40": {
     "type": "PHONE_NUMBER",
     "original": "20220803-40",
-    "replacement": "523.539.8454x61567"
+    "replacement": "653.961.5305x15220"
   },
   "sebi/ho/depa-ii": {
     "type": "ORGANIZATION",
     "original": "SEBI/HO/DEPA-II",
-    "replacement": "Sutton-Abbott"
-  },
-  "sebi or stock exchanges": {
-    "type": "ORGANIZATION",
-    "original": "SEBI or Stock Exchanges",
-    "replacement": "Frey, Santos and Johnson"
+    "replacement": "Guerra, Blake and Harrison"
   },
   "sms": {
     "type": "ORGANIZATION",
     "original": "SMS",
-    "replacement": "Gray-Tran"
-  },
-  "the sponsor banks": {
-    "type": "ORGANIZATION",
-    "original": "the Sponsor Banks",
-    "replacement": "Walsh Ltd"
-  },
-  "upi pin": {
-    "type": "ORGANIZATION",
-    "original": "UPI PIN",
-    "replacement": "Miller Group"
-  },
-  "aif": {
-    "type": "ORGANIZATION",
-    "original": "AIF",
-    "replacement": "Mueller, Knight and Hodge"
-  },
-  "alternate investment fund": {
-    "type": "ORGANIZATION",
-    "original": "Alternate Investment Fund",
-    "replacement": "Jacobson Inc"
-  },
-  "a.y.": {
-    "type": "PERSON",
-    "original": "A.Y.",
-    "replacement": "Steven Schwartz"
-  },
-  "cdsl": {
-    "type": "ORGANIZATION",
-    "original": "CDSL",
-    "replacement": "Alvarez, Williams and Jones"
+    "replacement": "Smith, Miller and Scott"
   },
   "central depository services": {
     "type": "ORGANIZATION",
     "original": "Central Depository Services",
-    "replacement": "Lam-Elliott"
+    "replacement": "Dunn Ltd"
   },
   "customs": {
     "type": "ORGANIZATION",
     "original": "Customs",
-    "replacement": "White LLC"
+    "replacement": "Rose, Rodriguez and Roberts"
   },
   "service tax appellate tribunal": {
     "type": "ORGANIZATION",
     "original": "Service Tax Appellate Tribunal",
-    "replacement": "Ali PLC"
-  },
-  "csr": {
-    "type": "ORGANIZATION",
-    "original": "CSR",
-    "replacement": "Goodwin Ltd"
-  },
-  "nsdl": {
-    "type": "ORGANIZATION",
-    "original": "NSDL",
-    "replacement": "Hickman-Evans"
-  },
-  "dp": {
-    "type": "ORGANIZATION",
-    "original": "DP",
-    "replacement": "Allen, Davenport and Price"
-  },
-  "dp/ depository participant": {
-    "type": "PERSON",
-    "original": "DP/ Depository Participant",
-    "replacement": "Evelyn Campos"
-  },
-  "ebit": {
-    "type": "ORGANIZATION",
-    "original": "EBIT",
-    "replacement": "Gibbs Ltd"
-  },
-  "fdi": {
-    "type": "ORGANIZATION",
-    "original": "FDI",
-    "replacement": "Miller, Mcgee and Reed"
+    "replacement": "Martinez-Allen"
   },
   "foreign exchange management act": {
     "type": "ORGANIZATION",
     "original": "Foreign Exchange Management Act",
-    "replacement": "Kim Inc"
-  },
-  "bill": {
-    "type": "PERSON",
-    "original": "Bill",
-    "replacement": "Randy Friedman"
-  },
-  "the lok sabha": {
-    "type": "PERSON",
-    "original": "the Lok Sabha",
-    "replacement": "Raymond Johnson"
+    "replacement": "Bauer, Bryant and Rodriguez"
   },
   "the central government": {
     "type": "ORGANIZATION",
     "original": "the Central Government",
-    "replacement": "Bowers-Hayes"
-  },
-  "fvci": {
-    "type": "ORGANIZATION",
-    "original": "FVCI",
-    "replacement": "Kelly Group"
+    "replacement": "Carlson-Smith"
   },
   "foreign venture capital investors": {
     "type": "ORGANIZATION",
     "original": "Foreign Venture Capital Investors",
-    "replacement": "Lopez-Willis"
+    "replacement": "Andrews, Higgins and Carter"
   },
   "foreign venture capital investor": {
     "type": "ORGANIZATION",
     "original": "Foreign Venture Capital Investor",
-    "replacement": "Miller-Montgomery"
-  },
-  "goi / central government": {
-    "type": "ORGANIZATION",
-    "original": "GoI / Central Government",
-    "replacement": "Marquez Inc"
-  },
-  "huf": {
-    "type": "ORGANIZATION",
-    "original": "HUF",
-    "replacement": "Moore-Dawson"
-  },
-  "iatf": {
-    "type": "ORGANIZATION",
-    "original": "IATF",
-    "replacement": "Moore, Price and Ward"
+    "replacement": "Mendez and Sons"
   },
   "international financial reporting standards": {
     "type": "ORGANIZATION",
     "original": "International Financial Reporting Standards",
-    "replacement": "Smith LLC"
+    "replacement": "Butler, Beck and Miller"
   },
   "the companies (indian accounting standards) rules": {
     "type": "ORGANIZATION",
     "original": "the Companies (Indian Accounting Standards) Rules",
-    "replacement": "Ward-Nelson"
-  },
-  "iso": {
-    "type": "ORGANIZATION",
-    "original": "ISO",
-    "replacement": "Miller Group"
+    "replacement": "Jones-Fox"
   },
   "international organization for standards": {
     "type": "ORGANIZATION",
     "original": "International Organization for Standards",
-    "replacement": "Hawkins-Hunt"
-  },
-  "mclr": {
-    "type": "ORGANIZATION",
-    "original": "MCLR",
-    "replacement": "Johnson LLC"
-  },
-  "mn/ mn": {
-    "type": "ORGANIZATION",
-    "original": "Mn/ mn",
-    "replacement": "Davis, George and Nguyen"
-  },
-  "n.a.": {
-    "type": "ORGANIZATION",
-    "original": "N.A.",
-    "replacement": "Smith-Gutierrez"
-  },
-  "na": {
-    "type": "ORGANIZATION",
-    "original": "NA",
-    "replacement": "Hardy PLC"
-  },
-  "nach": {
-    "type": "LOCATION",
-    "original": "NACH",
-    "replacement": "PSC 3982, Box 6224, APO AA 35681"
+    "replacement": "Hartman, Romero and Smith"
   },
   "national automated clearing house": {
     "type": "ORGANIZATION",
     "original": "National Automated Clearing House",
-    "replacement": "Thomas-Jackson"
-  },
-  "neft": {
-    "type": "ORGANIZATION",
-    "original": "NEFT",
-    "replacement": "Fisher-Washington"
+    "replacement": "Williams-Hughes"
   },
   "national payments corporation of india": {
     "type": "ORGANIZATION",
     "original": "National Payments Corporation of India",
-    "replacement": "Ward and Sons"
+    "replacement": "King-Smith"
   },
   "the foreign exchange management (deposit) regulations": {
     "type": "ORGANIZATION",
     "original": "the Foreign Exchange Management (Deposit) Regulations",
-    "replacement": "Weber, Wheeler and Gonzalez"
-  },
-  "nri": {
-    "type": "ORGANIZATION",
-    "original": "NRI",
-    "replacement": "Taylor Inc"
-  },
-  "nro account": {
-    "type": "ORGANIZATION",
-    "original": "NRO Account",
-    "replacement": "Cook-Oliver"
-  },
-  "national securities depository limited": {
-    "type": "ORGANIZATION",
-    "original": "National Securities Depository Limited",
-    "replacement": "Alexander-Jordan"
-  },
-  "ocb": {
-    "type": "ORGANIZATION",
-    "original": "OCB",
-    "replacement": "Mccann, Taylor and Flores"
+    "replacement": "Cooper Ltd"
   },
   "nris": {
     "type": "ORGANIZATION",
     "original": "NRIs",
-    "replacement": "Harris, Edwards and Oconnell"
-  },
-  "oci": {
-    "type": "ORGANIZATION",
-    "original": "OCI",
-    "replacement": "Carter-Neal"
+    "replacement": "Fuller, Ingram and Moss"
   },
   "overseas citizen of india": {
     "type": "ORGANIZATION",
     "original": "Overseas Citizen of India",
-    "replacement": "Faulkner-Casey"
-  },
-  "p/e ratio": {
-    "type": "ORGANIZATION",
-    "original": "P/E Ratio",
-    "replacement": "Bennett-Velasquez"
+    "replacement": "Anderson-Bell"
   },
   "reserve bank of india": {
     "type": "ORGANIZATION",
     "original": "Reserve Bank of India",
-    "replacement": "Diaz-Frederick"
-  },
-  "regulation s": {
-    "type": "ORGANIZATION",
-    "original": "Regulation S",
-    "replacement": "Vargas PLC"
-  },
-  "rtgs": {
-    "type": "ORGANIZATION",
-    "original": "RTGS",
-    "replacement": "Maldonado PLC"
-  },
-  "sebi aif regulations": {
-    "type": "ORGANIZATION",
-    "original": "SEBI AIF Regulations",
-    "replacement": "Benton Group"
-  },
-  "sebi bti regulations": {
-    "type": "ORGANIZATION",
-    "original": "SEBI BTI Regulations",
-    "replacement": "Clark, Salinas and Guerra"
-  },
-  "sebi fvci regulations": {
-    "type": "ORGANIZATION",
-    "original": "SEBI FVCI Regulations",
-    "replacement": "Fuentes Group"
-  },
-  "sebi rta": {
-    "type": "ORGANIZATION",
-    "original": "SEBI RTA",
-    "replacement": "Porter, Schultz and Allen"
+    "replacement": "Li-Thompson"
   },
   "sebi/ho/mirsd/": {
     "type": "ORGANIZATION",
     "original": "SEBI/HO/MIRSD/",
-    "replacement": "Moore, Henderson and Bennett"
+    "replacement": "Marshall, Dominguez and Welch"
   },
   "mirsd-pod/p/cir/2025/91": {
     "type": "ORGANIZATION",
     "original": "MIRSD-PoD/P/CIR/2025/91",
-    "replacement": "Ewing-Mendoza"
-  },
-  "sebi sbeb & se": {
-    "type": "ORGANIZATION",
-    "original": "SEBI SBEB & SE",
-    "replacement": "Ferguson-Mclean"
-  },
-  "sebi vcf regulations": {
-    "type": "ORGANIZATION",
-    "original": "SEBI VCF Regulations",
-    "replacement": "Barnes, Johnson and Schmitt"
+    "replacement": "Brown Group"
   },
   "venture capital fund": {
     "type": "ORGANIZATION",
     "original": "Venture Capital Fund",
-    "replacement": "Woodard, Herrera and Little"
+    "replacement": "Carter Inc"
   },
   "united states securities act": {
     "type": "ORGANIZATION",
     "original": "United States Securities Act",
-    "replacement": "Rodriguez and Sons"
+    "replacement": "Blackwell LLC"
   },
-  "united states/ u.s.": {
+  "united states dollars": {
     "type": "ORGANIZATION",
-    "original": "United States/ U.S.",
-    "replacement": "Ortega, Jackson and Salazar"
-  },
-  "aas": {
-    "type": "ORGANIZATION",
-    "original": "AAS",
-    "replacement": "Terrell, Byrd and Ross"
-  },
-  "acc": {
-    "type": "ORGANIZATION",
-    "original": "ACC",
-    "replacement": "Sheppard-Jordan"
+    "original": "United States Dollars",
+    "replacement": "Robertson-Hays"
   },
   "advanced chemistry cell": {
     "type": "ORGANIZATION",
     "original": "Advanced Chemistry Cell",
-    "replacement": "Garcia and Sons"
+    "replacement": "Kennedy, Johnson and Lucas"
   },
   "atal mission for rejuvenation and urban transformation": {
     "type": "ORGANIZATION",
     "original": "Atal Mission for Rejuvenation and Urban Transformation",
-    "replacement": "Burgess, Grant and Watts"
-  },
-  "bcd": {
-    "type": "ORGANIZATION",
-    "original": "BCD",
-    "replacement": "Griffin Group"
-  },
-  "bess": {
-    "type": "PERSON",
-    "original": "BESS",
-    "replacement": "Michael Vaughn"
+    "replacement": "Kelly-Norman"
   },
   "battery energy storage system": {
     "type": "ORGANIZATION",
     "original": "Battery Energy Storage System",
-    "replacement": "Cooper Inc"
+    "replacement": "Rivera, Martinez and Richardson"
   },
   "bureau of indian standards": {
     "type": "ORGANIZATION",
     "original": "Bureau of Indian Standards",
-    "replacement": "Garcia-Perry"
-  },
-  "bldc": {
-    "type": "ORGANIZATION",
-    "original": "BLDC",
-    "replacement": "Wilson Ltd"
+    "replacement": "Paul-Kline"
   },
   "brushless direct current": {
     "type": "ORGANIZATION",
     "original": "Brushless Direct Current",
-    "replacement": "Bailey LLC"
-  },
-  "bta": {
-    "type": "ORGANIZATION",
-    "original": "BTA",
-    "replacement": "Mueller-Boyd"
-  },
-  "cea": {
-    "type": "ORGANIZATION",
-    "original": "CEA",
-    "replacement": "Alvarez-Kim"
+    "replacement": "Morgan-Lopez"
   },
   "central electricity authority": {
     "type": "ORGANIZATION",
     "original": "Central Electricity Authority",
-    "replacement": "Chavez, Jones and Williams"
-  },
-  "cerc": {
-    "type": "ORGANIZATION",
-    "original": "CERC",
-    "replacement": "Wilson, Sweeney and Wong"
+    "replacement": "Jimenez, Glass and Stone"
   },
   "central electricity regulatory commission": {
     "type": "ORGANIZATION",
     "original": "Central Electricity Regulatory Commission",
-    "replacement": "Marsh, Spears and Yang"
-  },
-  "continuous transposed conductors": {
-    "type": "PERSON",
-    "original": "Continuous Transposed Conductors",
-    "replacement": "Kristen Rivera"
-  },
-  "cuf": {
-    "type": "ORGANIZATION",
-    "original": "CUF",
-    "replacement": "Mullen-Hall"
-  },
-  "ddugjy": {
-    "type": "ORGANIZATION",
-    "original": "DDUGJY",
-    "replacement": "Soto-Lopez"
-  },
-  "deen dayal": {
-    "type": "PERSON",
-    "original": "Deen Dayal",
-    "replacement": "Jennifer Mclaughlin"
-  },
-  "dfi": {
-    "type": "ORGANIZATION",
-    "original": "DFI",
-    "replacement": "Cole Group"
+    "replacement": "Acosta Inc"
   },
   "development finance institution": {
     "type": "ORGANIZATION",
     "original": "Development Finance Institution",
-    "replacement": "Smith-Lewis"
-  },
-  "dfia": {
-    "type": "ORGANIZATION",
-    "original": "DFIA",
-    "replacement": "Goodwin-Stokes"
+    "replacement": "Morrison-Short"
   },
   "duty-free import authorisation": {
     "type": "ORGANIZATION",
     "original": "Duty-Free Import Authorisation",
-    "replacement": "Ray PLC"
+    "replacement": "Carter, Garcia and Murphy"
   },
   "diesel generators": {
     "type": "ORGANIZATION",
     "original": "Diesel Generators",
-    "replacement": "Diaz and Sons"
+    "replacement": "Parker-Morrison"
   },
   "taxes": {
     "type": "ORGANIZATION",
     "original": "Taxes",
-    "replacement": "Wilson-Lambert"
-  },
-  "emis": {
-    "type": "PERSON",
-    "original": "EMIS",
-    "replacement": "Vincent Edwards MD"
+    "replacement": "Jackson-Wallace"
   },
   "education management information system": {
     "type": "ORGANIZATION",
     "original": "Education Management Information System",
-    "replacement": "Matthews-Bailey"
-  },
-  "epcg": {
-    "type": "PERSON",
-    "original": "EPCG",
-    "replacement": "Lisa Cervantes"
+    "replacement": "Williams-Berg"
   },
   "export promotion capital goods": {
     "type": "ORGANIZATION",
     "original": "Export Promotion Capital Goods",
-    "replacement": "Mcbride, Sellers and Lawrence"
-  },
-  "fe": {
-    "type": "ORGANIZATION",
-    "original": "FE",
-    "replacement": "Anderson, Wilson and Torres"
-  },
-  "fhp": {
-    "type": "ORGANIZATION",
-    "original": "FHP",
-    "replacement": "Brooks and Sons"
-  },
-  "fre": {
-    "type": "ORGANIZATION",
-    "original": "FRE",
-    "replacement": "Price, Carlson and Andrews"
-  },
-  "fsa": {
-    "type": "ORGANIZATION",
-    "original": "FSA",
-    "replacement": "Lopez-Reid"
-  },
-  "fta": {
-    "type": "ORGANIZATION",
-    "original": "FTA",
-    "replacement": "Ellison, Arias and Thompson"
-  },
-  "gva": {
-    "type": "ORGANIZATION",
-    "original": "GVA",
-    "replacement": "Burns and Sons"
+    "replacement": "Mendez-Graham"
   },
   "gw": {
     "type": "PERSON",
     "original": "GW",
-    "replacement": "Ryan Harvey"
+    "replacement": "Rebecca Brown"
   },
   "ht": {
     "type": "ORGANIZATION",
     "original": "HT",
-    "replacement": "Crane-Washington"
-  },
-  "hvac": {
-    "type": "ORGANIZATION",
-    "original": "HVAC",
-    "replacement": "Ochoa PLC"
+    "replacement": "Walsh, Cox and Owen"
   },
   "air conditioning": {
     "type": "ORGANIZATION",
     "original": "Air Conditioning",
-    "replacement": "Delgado, Ortiz and Vasquez"
-  },
-  "hvdc": {
-    "type": "ORGANIZATION",
-    "original": "HVDC",
-    "replacement": "Larsen, Burns and Miller"
+    "replacement": "Moore, Johnson and Allison"
   },
   "internal combustion engine": {
     "type": "ORGANIZATION",
     "original": "Internal Combustion Engine",
-    "replacement": "Flynn and Sons"
-  },
-  "iea": {
-    "type": "ORGANIZATION",
-    "original": "IEA",
-    "replacement": "Johnson-Walker"
+    "replacement": "Harrington, Johnson and Jones"
   },
   "international energy agency": {
     "type": "ORGANIZATION",
     "original": "International Energy Agency",
-    "replacement": "Jackson-Ellis"
-  },
-  "iebr": {
-    "type": "ORGANIZATION",
-    "original": "IEBR",
-    "replacement": "Barton, Simpson and Dixon"
+    "replacement": "Diaz, Reyes and Bradley"
   },
   "internal and extra budgetary resources": {
     "type": "ORGANIZATION",
     "original": "Internal and Extra Budgetary Resources",
-    "replacement": "Wilson, Hampton and Morrow"
-  },
-  "iec": {
-    "type": "ORGANIZATION",
-    "original": "IEC",
-    "replacement": "Weaver-Sherman"
+    "replacement": "Hernandez, Cole and Watson"
   },
   "international electrotechnical commission": {
     "type": "ORGANIZATION",
     "original": "International Electrotechnical Commission",
-    "replacement": "Alexander, Robinson and Coleman"
-  },
-  "iip": {
-    "type": "ORGANIZATION",
-    "original": "IIP",
-    "replacement": "Greer, Potter and Evans"
+    "replacement": "Hines-Berry"
   },
   "industrial production": {
     "type": "ORGANIZATION",
     "original": "Industrial Production",
-    "replacement": "Cole LLC"
-  },
-  "imf": {
-    "type": "ORGANIZATION",
-    "original": "IMF",
-    "replacement": "Gonzales Inc"
+    "replacement": "Richardson, Edwards and Ramirez"
   },
   "international monetary fund": {
     "type": "ORGANIZATION",
     "original": "International Monetary Fund",
-    "replacement": "Clark Ltd"
+    "replacement": "Johnson and Sons"
   },
   "integrated power development scheme": {
     "type": "ORGANIZATION",
     "original": "Integrated Power Development Scheme",
-    "replacement": "Norris, Callahan and Bishop"
-  },
-  "ists": {
-    "type": "ORGANIZATION",
-    "original": "ISTS",
-    "replacement": "Martin-Taylor"
+    "replacement": "Holmes-Mcintyre"
   },
   "inter-state transmission system": {
     "type": "ORGANIZATION",
     "original": "Inter-State Transmission System",
-    "replacement": "Li Inc"
+    "replacement": "Green LLC"
   },
   "kv": {
     "type": "ORGANIZATION",
     "original": "kV",
-    "replacement": "Bell, Campbell and Ryan"
-  },
-  "kilovolt": {
-    "type": "LOCATION",
-    "original": "Kilovolt",
-    "replacement": "9481 Sydney Turnpike Suite 042, East Dustin, MD 32948"
-  },
-  "lpg": {
-    "type": "ORGANIZATION",
-    "original": "LPG",
-    "replacement": "Long, Thomas and Chen"
-  },
-  "mospi": {
-    "type": "ORGANIZATION",
-    "original": "MOSPI",
-    "replacement": "Perry, Hayes and Schultz"
+    "replacement": "Griffin, Davies and Mitchell"
   },
   "ministry of statistics and programme implementation": {
     "type": "ORGANIZATION",
     "original": "Ministry of Statistics and Programme Implementation",
-    "replacement": "Powell Ltd"
-  },
-  "mva": {
-    "type": "ORGANIZATION",
-    "original": "MVA",
-    "replacement": "Neal-Wiley"
+    "replacement": "Gonzalez-Taylor"
   },
   "mega volt-amperes": {
     "type": "ORGANIZATION",
     "original": "Mega Volt-Amperes",
-    "replacement": "Clements-Murphy"
-  },
-  "mww": {
-    "type": "ORGANIZATION",
-    "original": "MWW",
-    "replacement": "Melton Ltd"
-  },
-  "magnet winding wires": {
-    "type": "ORGANIZATION",
-    "original": "Magnet Winding Wires",
-    "replacement": "Simon Group"
+    "replacement": "Hayes Ltd"
   },
   "national electric mobility mission plan": {
     "type": "ORGANIZATION",
     "original": "National Electric Mobility Mission Plan",
-    "replacement": "Beck, Howard and Brown"
-  },
-  "nep": {
-    "type": "ORGANIZATION",
-    "original": "NEP",
-    "replacement": "Sanders, Donaldson and Summers"
+    "replacement": "Osborn-Cochran"
   },
   "national infrastructure pipeline": {
     "type": "ORGANIZATION",
     "original": "National Infrastructure Pipeline",
-    "replacement": "Adams-Clayton"
+    "replacement": "Contreras-Mckinney"
   },
   "national monetization pipeline": {
     "type": "ORGANIZATION",
     "original": "National Monetization Pipeline",
-    "replacement": "Kelley-Anderson"
-  },
-  "otg": {
-    "type": "ORGANIZATION",
-    "original": "OTG",
-    "replacement": "Kramer-Shannon"
-  },
-  "grill": {
-    "type": "PERSON",
-    "original": "Grill",
-    "replacement": "Amber Sims"
-  },
-  "profit after tax": {
-    "type": "ORGANIZATION",
-    "original": "Profit After Tax",
-    "replacement": "Smith-Noble"
-  },
-  "pli": {
-    "type": "ORGANIZATION",
-    "original": "PLI",
-    "replacement": "Alexander Inc"
-  },
-  "pmay": {
-    "type": "ORGANIZATION",
-    "original": "PMAY",
-    "replacement": "Harris-Barker"
+    "replacement": "Daniels, Vance and York"
   },
   "pradhan mantri awas yojana": {
     "type": "ORGANIZATION",
     "original": "Pradhan Mantri Awas Yojana",
-    "replacement": "Khan LLC"
+    "replacement": "Mckinney, Graves and Thompson"
   },
   "pradhan mantri kisan": {
     "type": "ORGANIZATION",
     "original": "Pradhan Mantri Kisan",
-    "replacement": "Baxter LLC"
-  },
-  "urja suraksha": {
-    "type": "PERSON",
-    "original": "Urja Suraksha",
-    "replacement": "Isaac Miller"
-  },
-  "pwil": {
-    "type": "ORGANIZATION",
-    "original": "PWIL",
-    "replacement": "Mckee, Martin and Sanders"
+    "replacement": "Hicks-Martinez"
   },
   "precision wires india limited": {
     "type": "ORGANIZATION",
     "original": "Precision Wires India Limited",
-    "replacement": "Barber-Fischer"
-  },
-  "qsr": {
-    "type": "ORGANIZATION",
-    "original": "QSR",
-    "replacement": "Rios-Padilla"
+    "replacement": "Conner and Sons"
   },
   "quick service restaurants": {
     "type": "ORGANIZATION",
     "original": "Quick Service Restaurants",
-    "replacement": "Lewis Inc"
-  },
-  "rdss": {
-    "type": "ORGANIZATION",
-    "original": "RDSS",
-    "replacement": "Wheeler PLC"
+    "replacement": "Johnson-Spencer"
   },
   "renewable energy resources": {
     "type": "ORGANIZATION",
     "original": "Renewable Energy Resources",
-    "replacement": "Wallace, Smith and Cooper"
-  },
-  "rohs": {
-    "type": "ORGANIZATION",
-    "original": "RoHS",
-    "replacement": "Mcneil Group"
-  },
-  "rpo": {
-    "type": "ORGANIZATION",
-    "original": "RPO",
-    "replacement": "Anderson, Jones and Reyes"
-  },
-  "seci": {
-    "type": "PERSON",
-    "original": "SECI",
-    "replacement": "Ashley Edwards"
+    "replacement": "Mcdonald-Bird"
   },
   "solar energy corporation of india limited": {
     "type": "ORGANIZATION",
     "original": "Solar Energy Corporation of India Limited",
-    "replacement": "Taylor-Ayala"
+    "replacement": "Salazar Inc"
   },
   "trade infrastructure for export scheme": {
     "type": "ORGANIZATION",
     "original": "Trade Infrastructure for Export Scheme",
-    "replacement": "May Ltd"
-  },
-  "uk": {
-    "type": "LOCATION",
-    "original": "UK",
-    "replacement": "275 Courtney Drive, Jensenmouth, VI 28975"
-  },
-  "united kingdom": {
-    "type": "LOCATION",
-    "original": "United Kingdom",
-    "replacement": "19656 Moody Gateway, Deannabury, OH 79275"
-  },
-  "w&c": {
-    "type": "PERSON",
-    "original": "W&C",
-    "replacement": "Lisa Maxwell"
-  },
-  "operations": {
-    "type": "ORGANIZATION",
-    "original": "Operations",
-    "replacement": "Johnson, Boone and Liu"
-  },
-  "pat cagr (fy23 - fy25": {
-    "type": "PERSON",
-    "original": "PAT CAGR (FY23 - FY25",
-    "replacement": "Lawrence Lopez"
-  },
-  "pat": {
-    "type": "LOCATION",
-    "original": "PAT",
-    "replacement": "76137 Allison Bridge, Sarahberg, MS 74999"
+    "replacement": "Parker Ltd"
   },
   "pat margin": {
     "type": "PERSON",
     "original": "PAT Margin",
-    "replacement": "Joshua Thompson"
+    "replacement": "Kelly Hammond"
   },
   "total equity": {
     "type": "ORGANIZATION",
     "original": "Total\tEquity",
-    "replacement": "Best-Townsend"
-  },
-  "y-o-": {
-    "type": "ORGANIZATION",
-    "original": "Y-o-",
-    "replacement": "Matthews Inc"
-  },
-  "c. operational": {
-    "type": "ORGANIZATION",
-    "original": "C.  Operational",
-    "replacement": "Lewis-Livingston"
+    "replacement": "Jones, Compton and Day"
   },
   "sale(2": {
     "type": "ORGANIZATION",
     "original": "Sale(2",
-    "replacement": "Hunter-Fuller"
+    "replacement": "Owens-Holmes"
   },
   "maithili rajesh hegde": {
     "type": "PERSON",
     "original": "Maithili Rajesh Hegde",
-    "replacement": "Jennifer Miles"
+    "replacement": "Ronald Arnold"
   },
   "katyayani balasubramanian": {
     "type": "PERSON",
     "original": "Katyayani Balasubramanian",
-    "replacement": "Joshua Jensen"
-  },
-  "rohit": {
-    "type": "PERSON",
-    "original": "Rohit",
-    "replacement": "Eric Dixon"
+    "replacement": "Patricia Anderson"
   },
   "maithili": {
     "type": "PERSON",
     "original": "Maithili",
-    "replacement": "Robert Herrera"
+    "replacement": "Sheena Guerra"
   },
   "malabar india fund limited": {
     "type": "ORGANIZATION",
     "original": "Malabar India Fund Limited",
-    "replacement": "Willis-Hines"
+    "replacement": "Hernandez, Martin and Morris"
   },
   "rupal k. sancheti": {
     "type": "PERSON",
     "original": "Rupal K. Sancheti",
-    "replacement": "Maria Collins"
+    "replacement": "Hannah Everett"
   },
   "salil ajay bhargava": {
     "type": "PERSON",
     "original": "Salil Ajay Bhargava",
-    "replacement": "Troy Allen"
+    "replacement": "Sarah King"
   },
   "jabeen ajay menon": {
     "type": "PERSON",
     "original": "Jabeen Ajay Menon",
-    "replacement": "Tim Wilson"
+    "replacement": "Krista Martinez"
   },
   "sunil": {
     "type": "PERSON",
     "original": "Sunil",
-    "replacement": "Amy Wade"
+    "replacement": "Joseph Shaw"
   },
   "kushal electricals": {
     "type": "ORGANIZATION",
     "original": "Kushal Electricals",
-    "replacement": "Yang, Wilson and Zimmerman"
+    "replacement": "Vargas PLC"
   },
   "distriparks": {
     "type": "PERSON",
     "original": "Distriparks",
-    "replacement": "Carla Benton"
+    "replacement": "Matthew Le"
   },
   "parijat foundation": {
     "type": "ORGANIZATION",
     "original": "Parijat Foundation",
-    "replacement": "Holmes, Carson and Green"
-  },
-  "deposit": {
-    "type": "ORGANIZATION",
-    "original": "Deposit",
-    "replacement": "Martinez-Norman"
+    "replacement": "Morgan, Bradshaw and Williams"
   },
   "infra park 4 private": {
     "type": "ORGANIZATION",
     "original": "Infra Park 4 Private",
-    "replacement": "Quinn-Wilson"
+    "replacement": "Miller Ltd"
   },
   "₹5": {
     "type": "ORGANIZATION",
     "original": "₹5",
-    "replacement": "Rogers Group"
-  },
-  "kushal subbayya hegde*^&": {
-    "type": "ORGANIZATION",
-    "original": "Kushal Subbayya Hegde*^&",
-    "replacement": "Warren-Baker"
-  },
-  "pushpa kushal hegde*^&": {
-    "type": "ORGANIZATION",
-    "original": "Pushpa Kushal Hegde*^&",
-    "replacement": "Burton, Crawford and Dixon"
-  },
-  "rajesh kushal hegde*^&": {
-    "type": "ORGANIZATION",
-    "original": "Rajesh Kushal Hegde*^&",
-    "replacement": "Porter PLC"
-  },
-  "rohit kushal hegde*^&": {
-    "type": "ORGANIZATION",
-    "original": "Rohit Kushal Hegde*^&",
-    "replacement": "Richardson LLC"
-  },
-  "rakhi girija shetty&": {
-    "type": "ORGANIZATION",
-    "original": "Rakhi Girija Shetty&",
-    "replacement": "Shannon Ltd"
-  },
-  "rakhi girija shetty^&": {
-    "type": "ORGANIZATION",
-    "original": "Rakhi Girija Shetty^&",
-    "replacement": "Wilson, Yang and Smith"
-  },
-  "dhaulagiri family trust&": {
-    "type": "ORGANIZATION",
-    "original": "Dhaulagiri Family Trust&",
-    "replacement": "Sanchez Group"
-  },
-  "everest family trust&": {
-    "type": "ORGANIZATION",
-    "original": "Everest Family Trust&",
-    "replacement": "Reyes-Hernandez"
-  },
-  "makalu family trust&": {
-    "type": "ORGANIZATION",
-    "original": "Makalu Family Trust&",
-    "replacement": "Tran Ltd"
-  },
-  "broad family trust&": {
-    "type": "ORGANIZATION",
-    "original": "Broad Family Trust&",
-    "replacement": "Rios, Walker and Wright"
-  },
-  "annapurna family trust&": {
-    "type": "ORGANIZATION",
-    "original": "Annapurna Family Trust&",
-    "replacement": "Flores, Mckenzie and Duncan"
-  },
-  "maithili rajesh hegde&": {
-    "type": "ORGANIZATION",
-    "original": "Maithili Rajesh Hegde&",
-    "replacement": "Shaw Inc"
-  },
-  "katyayani balasubramanian&": {
-    "type": "ORGANIZATION",
-    "original": "Katyayani Balasubramanian&",
-    "replacement": "Walker PLC"
+    "replacement": "Baker, Clark and Armstrong"
   },
   "transferor": {
     "type": "ORGANIZATION",
     "original": "Transferor",
-    "replacement": "Finley Inc"
+    "replacement": "Fowler, Jimenez and Burton"
   },
   "s. n": {
     "type": "ORGANIZATION",
     "original": "S. N",
-    "replacement": "Cline-Ayala"
-  },
-  "ns": {
-    "type": "LOCATION",
-    "original": "ns",
-    "replacement": "705 Kelly Tunnel, Jodibury, NH 48771"
+    "replacement": "May-Turner"
   },
   "specialized": {
     "type": "ORGANIZATION",
     "original": "Specialized",
-    "replacement": "Bonilla, Cuevas and Parsons"
-  },
-  "moa": {
-    "type": "ORGANIZATION",
-    "original": "MoA",
-    "replacement": "Mccullough, Hodges and Sanchez"
+    "replacement": "Ballard Ltd"
   },
   "dm shetty": {
     "type": "ORGANIZATION",
     "original": "DM Shetty",
-    "replacement": "Randolph Inc"
-  },
-  "gopal bo": {
-    "type": "PERSON",
-    "original": "Gopal BO",
-    "replacement": "Gregory Franco"
+    "replacement": "Evans-Jones"
   },
   "sa shetty": {
     "type": "ORGANIZATION",
     "original": "SA Shetty",
-    "replacement": "Tapia Inc"
+    "replacement": "Moore Group"
   },
   "jayaram shetty": {
     "type": "ORGANIZATION",
     "original": "Jayaram Shetty",
-    "replacement": "Bennett, Rojas and Parker"
+    "replacement": "Marshall-Peterson"
   },
   "karunakar hegde": {
     "type": "PERSON",
     "original": "Karunakar Hegde",
-    "replacement": "William Barnes"
-  },
-  "challan": {
-    "type": "PERSON",
-    "original": "Challan",
-    "replacement": "Valerie Thomas"
+    "replacement": "Scott Flores"
   },
   "karunakar hegde huf": {
     "type": "ORGANIZATION",
     "original": "Karunakar Hegde HUF",
-    "replacement": "Davis-Morse"
+    "replacement": "Hester-Anderson"
   },
   "narayana b. shetty": {
     "type": "PERSON",
     "original": "Narayana B. Shetty",
-    "replacement": "Kelly Haynes"
+    "replacement": "Justin Flores"
   },
   "shubhkamal leasing": {
     "type": "ORGANIZATION",
     "original": "Shubhkamal Leasing",
-    "replacement": "Ellis-Adkins"
+    "replacement": "Martinez-Cole"
   },
   "investment private limited": {
     "type": "ORGANIZATION",
     "original": "Investment Private Limited",
-    "replacement": "Davis, Anderson and Wilkins"
+    "replacement": "Davis LLC"
   },
   "vijay hegde": {
     "type": "PERSON",
     "original": "Vijay Hegde",
-    "replacement": "Keith Graham"
-  },
-  "working capital": {
-    "type": "ORGANIZATION",
-    "original": "Working Capital",
-    "replacement": "Young LLC"
-  },
-  "taloja unit": {
-    "type": "ORGANIZATION",
-    "original": "Taloja Unit",
-    "replacement": "Howe-Long"
+    "replacement": "Sharon Barnes"
   },
   "unpai": {
     "type": "PERSON",
     "original": "Unpai",
-    "replacement": "Erika Chavez"
+    "replacement": "Stephanie Li"
   },
   "state insurance": {
     "type": "ORGANIZATION",
     "original": "State Insurance",
-    "replacement": "Jones and Sons"
+    "replacement": "Griffith, Lee and Moore"
   },
   "provident fund": {
     "type": "ORGANIZATION",
     "original": "Provident Fund",
-    "replacement": "Chan PLC"
+    "replacement": "Owens, Koch and Jimenez"
   },
-  "goods and services tax&": {
+  "goods and services tax": {
     "type": "ORGANIZATION",
-    "original": "Goods and Services Tax&",
-    "replacement": "Moore and Sons"
+    "original": "Goods and Services Tax",
+    "replacement": "Landry PLC"
   },
   "facilities/ instrument": {
     "type": "ORGANIZATION",
     "original": "Facilities/ Instrument",
-    "replacement": "Owens-Russell"
+    "replacement": "Levy-Lewis"
   },
   "long term bank facilities": {
     "type": "ORGANIZATION",
     "original": "Long Term Bank Facilities",
-    "replacement": "Howard, Townsend and Hayes"
-  },
-  "non-institutional portion(4)(5": {
-    "type": "ORGANIZATION",
-    "original": "Non-Institutional Portion(4)(5",
-    "replacement": "Baker-Wilson"
-  },
-  "c) retail portion(4)(5": {
-    "type": "ORGANIZATION",
-    "original": "C) Retail Portion(4)(5",
-    "replacement": "Aguirre LLC"
+    "replacement": "Williams-Campbell"
   },
   "post-offer equity": {
     "type": "ORGANIZATION",
     "original": "post-Offer Equity",
-    "replacement": "Terry, Williams and Huff"
+    "replacement": "Khan, Pena and Ruiz"
   },
   "maximum": {
     "type": "ORGANIZATION",
     "original": "Maximum",
-    "replacement": "Hernandez-Dawson"
+    "replacement": "Smith, Rodriguez and Anderson"
   },
   "104": {
     "type": "ORGANIZATION",
     "original": "104",
-    "replacement": "Foster-Williams"
-  },
-  "pushpakamal": {
-    "type": "ORGANIZATION",
-    "original": "Pushpakamal",
-    "replacement": "Green-Ewing"
+    "replacement": "Luna-Gallagher"
   },
   "deccan gymkhana society": {
     "type": "ORGANIZATION",
     "original": "Deccan Gymkhana Society",
-    "replacement": "Crane Group"
+    "replacement": "Williams-Williams"
   },
   "pyc": {
     "type": "ORGANIZATION",
     "original": "PYC",
-    "replacement": "Adkins, Wright and Murray"
+    "replacement": "Lee, Tran and Jones"
   },
   "buena monte": {
     "type": "ORGANIZATION",
     "original": "Buena Monte",
-    "replacement": "Martinez Inc"
+    "replacement": "Cole, Pierce and Bryan"
   },
   "ncl": {
     "type": "ORGANIZATION",
     "original": "NCL",
-    "replacement": "Anderson Group"
+    "replacement": "Becker, Wilson and Hester"
   },
-  "panchvati": {
+  "panchvati, pashan, pune": {
     "type": "LOCATION",
-    "original": "Panchvati",
-    "replacement": "941 Wendy Flat, Lambland, MH 43957"
-  },
-  "pashan": {
-    "type": "LOCATION",
-    "original": "Pashan",
-    "replacement": "29667 Patrick Meadow Apt. 532, Joshuaberg, AZ 80993"
-  },
-  "pushpakamal apartment": {
-    "type": "PERSON",
-    "original": "Pushpakamal Apartment",
-    "replacement": "Danielle Phillips"
-  },
-  "erandawane": {
-    "type": "PERSON",
-    "original": "Erandawane",
-    "replacement": "Juan Brown"
+    "original": "Panchvati, Pashan, Pune",
+    "replacement": "523 Porter Cape Apt. 257, Hernandezhaven, DC 43488"
   },
   "pratik bunglow": {
     "type": "ORGANIZATION",
     "original": "Pratik Bunglow",
-    "replacement": "Reyes-Barnes"
+    "replacement": "Flores, Long and Jensen"
   },
   "senapati bapat road": {
     "type": "ORGANIZATION",
     "original": "Senapati Bapat Road",
-    "replacement": "Wilkerson, Fox and Mccoy"
+    "replacement": "Wheeler-Romero"
   },
-  "shivajinagar": {
+  "shivajinagar, model colony, pune": {
     "type": "LOCATION",
-    "original": "Shivajinagar",
-    "replacement": "5787 Durham Parkway, Paulburgh, AK 42296"
-  },
-  "model colony": {
-    "type": "LOCATION",
-    "original": "Model Colony",
-    "replacement": "0785 Terri Courts, Lake John, ND 97108"
-  },
-  "gopalkrupa apartment": {
-    "type": "PERSON",
-    "original": "Gopalkrupa Apartment",
-    "replacement": "Zachary Robinson"
-  },
-  "bhonde": {
-    "type": "LOCATION",
-    "original": "Bhonde",
-    "replacement": "2239 Drake Square Suite 905, New Stacy, MP 65018"
+    "original": "Shivajinagar, Model Colony, Pune",
+    "replacement": "947 Micheal Spring Apt. 694, New Thomasshire, OK 30325"
   },
   "ram kumar tiwari": {
     "type": "PERSON",
     "original": "Ram Kumar Tiwari",
-    "replacement": "Casey Johnson"
+    "replacement": "Lauren Jackson"
   },
   "a-259, jk road, minal residency, huzur, govindpura": {
     "type": "ORGANIZATION",
     "original": "A-259, JK Road, Minal Residency, Huzur, Govindpura",
-    "replacement": "Hall and Sons"
+    "replacement": "Griffith, Hampton and James"
   },
   "bhopal": {
     "type": "LOCATION",
     "original": "Bhopal",
-    "replacement": "59325 Samantha Vista Suite 002, Port Daniel, NC 48327"
+    "replacement": "91307 Barnes Loop, South Warren, RI 62315"
   },
   "madhya pradesh": {
     "type": "LOCATION",
     "original": "Madhya Pradesh",
-    "replacement": "USNV Bush, FPO AP 52352"
+    "replacement": "283 Bolton Neck, Edwardsburgh, NH 70379"
   },
   "indu jacob": {
     "type": "PERSON",
     "original": "Indu Jacob",
-    "replacement": "Gabrielle Morris"
+    "replacement": "Hector Ingram"
   },
   "a29": {
     "type": "ORGANIZATION",
     "original": "A29",
-    "replacement": "Oconnor Group"
+    "replacement": "Becker, Lara and Baker"
   },
   "abhimanshree society": {
     "type": "ORGANIZATION",
     "original": "Abhimanshree Society",
-    "replacement": "Yu, Banks and Thompson"
+    "replacement": "Lee-Wright"
   },
   "i-sec": {
     "type": "ORGANIZATION",
     "original": "I-Sec",
-    "replacement": "Steele, Mcfarland and Buchanan"
+    "replacement": "Evans, David and Hendrix"
   },
   "the issue, advertising": {
     "type": "ORGANIZATION",
     "original": "the Issue, Advertising",
-    "replacement": "Wade and Sons"
+    "replacement": "Bush-Vaughn"
   },
   "international institutional marketing of the issue": {
     "type": "ORGANIZATION",
     "original": "International Institutional Marketing of the Issue",
-    "replacement": "Parker-Barker"
+    "replacement": "Stewart-Bailey"
   },
   "domestic institutional marketing of the issue": {
     "type": "ORGANIZATION",
     "original": "Domestic Institutional Marketing of the Issue",
-    "replacement": "Thompson Inc"
+    "replacement": "Hill, Martinez and Rhodes"
   },
   "retail marketing": {
     "type": "ORGANIZATION",
     "original": "Retail Marketing",
-    "replacement": "Fry, Myers and Gamble"
+    "replacement": "Huang-Foster"
   },
   "coordination with stock-exchanges": {
     "type": "ORGANIZATION",
     "original": "Coordination with Stock-Exchanges",
-    "replacement": "Johnson, Guzman and Mccall"
-  },
-  "coordinating with stock exchanges": {
-    "type": "ORGANIZATION",
-    "original": "Coordinating with Stock Exchanges",
-    "replacement": "Walker, Cunningham and Zuniga"
+    "replacement": "Blevins-Ballard"
   },
   "hdfc limited karve road": {
     "type": "ORGANIZATION",
     "original": "HDFC Limited Karve Road",
-    "replacement": "Rivera Inc"
+    "replacement": "Williams-Moses"
   },
   "+ 91 20 6729 5100": {
     "type": "PHONE_NUMBER",
     "original": "+ 91 20 6729 5100",
-    "replacement": "555.521.5704"
+    "replacement": "657-447-3384"
   },
   "hingne tare & associates flat no.": {
     "type": "ORGANIZATION",
     "original": "Hingne Tare & Associates Flat No.",
-    "replacement": "Jones, Scott and Rodriguez"
+    "replacement": "Gilbert PLC"
   },
   "hingnetare@gmail.com": {
     "type": "EMAIL_ADDRESS",
     "original": "hingnetare@gmail.com",
-    "replacement": "williamssamuel@example.com"
-  },
-  "underwriters": {
-    "type": "ORGANIZATION",
-    "original": "Underwriters",
-    "replacement": "Wilkerson Group"
+    "replacement": "johnsantiago@example.net"
   }
 }

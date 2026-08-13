@@ -1,0 +1,371 @@
+"use client";
+
+import { useState, useRef, useCallback } from "react";
+
+// ---------------------------------------------------------------------------
+// Types
+// ---------------------------------------------------------------------------
+
+interface EntityPreview {
+  original: string;
+  replacement: string;
+  type: string;
+}
+
+interface RedactionResult {
+  task_id: string;
+  mode: string;
+  stats: {
+    total_entities: number;
+    unique_entities: number;
+    by_type: Record<string, number>;
+    definitions_extracted: number;
+    segments_processed: number;
+  };
+  downloads: {
+    redacted: string;
+    entity_map: string;
+  };
+  preview: EntityPreview[];
+}
+
+type AppState = "idle" | "uploading" | "processing" | "done" | "error";
+
+// ---------------------------------------------------------------------------
+// API base URL
+// ---------------------------------------------------------------------------
+
+const API_BASE =
+  typeof window !== "undefined" && window.location.port === "3000"
+    ? "http://localhost:8000"
+    : "";
+
+// ---------------------------------------------------------------------------
+// Page Component
+// ---------------------------------------------------------------------------
+
+export default function Home() {
+  const [state, setState] = useState<AppState>("idle");
+  const [mode, setMode] = useState<"fake" | "blackout">("fake");
+  const [file, setFile] = useState<File | null>(null);
+  const [dragOver, setDragOver] = useState(false);
+  const [result, setResult] = useState<RedactionResult | null>(null);
+  const [error, setError] = useState<string>("");
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  // ---- File handling ----
+  const handleFile = useCallback((f: File) => {
+    if (!f.name.toLowerCase().endsWith(".docx")) {
+      setError("Please upload a .docx file.");
+      return;
+    }
+    setFile(f);
+    setError("");
+    setResult(null);
+    setState("idle");
+  }, []);
+
+  const onDrop = useCallback(
+    (e: React.DragEvent) => {
+      e.preventDefault();
+      setDragOver(false);
+      if (e.dataTransfer.files.length > 0) {
+        handleFile(e.dataTransfer.files[0]);
+      }
+    },
+    [handleFile]
+  );
+
+  const onDragOver = useCallback((e: React.DragEvent) => {
+    e.preventDefault();
+    setDragOver(true);
+  }, []);
+
+  const onDragLeave = useCallback(() => setDragOver(false), []);
+
+  // ---- Submit ----
+  const handleSubmit = async () => {
+    if (!file) return;
+
+    setState("processing");
+    setError("");
+
+    try {
+      const formData = new FormData();
+      formData.append("file", file);
+      formData.append("mode", mode);
+
+      const res = await fetch(`${API_BASE}/api/redact`, {
+        method: "POST",
+        body: formData,
+      });
+
+      if (!res.ok) {
+        const errData = await res.json();
+        throw new Error(errData.detail || "Server error");
+      }
+
+      const data: RedactionResult = await res.json();
+      setResult(data);
+      setState("done");
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : "Something went wrong");
+      setState("error");
+    }
+  };
+
+  // ---- Reset ----
+  const handleReset = () => {
+    setFile(null);
+    setResult(null);
+    setState("idle");
+    setError("");
+  };
+
+  return (
+    <main className="flex-1 flex flex-col items-center px-4 py-8 sm:py-14">
+      {/* ===== Header ===== */}
+      <header className="text-center mb-10 animate-in">
+        <div className="flex items-center justify-center gap-3 mb-3">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-lg">
+            🔒
+          </div>
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">
+            PII Redaction Tool
+          </h1>
+        </div>
+        <p className="text-slate-400 max-w-lg mx-auto text-sm sm:text-base">
+          Upload a Word document to automatically detect and redact personally
+          identifiable information with AI-powered precision.
+        </p>
+      </header>
+
+      {/* ===== Main Card ===== */}
+      <div className="glass-card w-full max-w-2xl p-6 sm:p-8 animate-in" style={{ animationDelay: "0.1s" }}>
+        {/* Upload Zone */}
+        <div
+          className={`upload-zone p-8 sm:p-12 text-center mb-6 ${dragOver ? "drag-over" : ""}`}
+          onDrop={onDrop}
+          onDragOver={onDragOver}
+          onDragLeave={onDragLeave}
+          onClick={() => fileInputRef.current?.click()}
+        >
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept=".docx"
+            className="hidden"
+            onChange={(e) => {
+              if (e.target.files?.[0]) handleFile(e.target.files[0]);
+            }}
+          />
+          {file ? (
+            <div>
+              <div className="text-3xl mb-2">📄</div>
+              <p className="text-white font-medium">{file.name}</p>
+              <p className="text-slate-500 text-sm mt-1">
+                {(file.size / 1024 / 1024).toFixed(1)} MB — Click to change
+              </p>
+            </div>
+          ) : (
+            <div>
+              <div className="text-3xl mb-2">📤</div>
+              <p className="text-slate-300 font-medium">
+                Drop your .docx file here
+              </p>
+              <p className="text-slate-500 text-sm mt-1">
+                or click to browse
+              </p>
+            </div>
+          )}
+        </div>
+
+        {/* Mode Selector */}
+        <div className="mb-6">
+          <label className="text-xs text-slate-500 uppercase tracking-wider font-semibold mb-2 block">
+            Redaction Mode
+          </label>
+          <div className="flex gap-3">
+            <button
+              className={`mode-btn flex-1 ${mode === "fake" ? "active" : ""}`}
+              onClick={() => setMode("fake")}
+              disabled={state === "processing"}
+            >
+              <span className="text-lg mr-2">🎭</span>
+              Fake Replacement
+            </button>
+            <button
+              className={`mode-btn flex-1 ${mode === "blackout" ? "active" : ""}`}
+              onClick={() => setMode("blackout")}
+              disabled={state === "processing"}
+            >
+              <span className="text-lg mr-2">█</span>
+              Blacked Out
+            </button>
+          </div>
+          <p className="text-slate-600 text-xs mt-2">
+            {mode === "fake"
+              ? "Replaces PII with realistic fake alternatives — preserves readability."
+              : "Replaces PII with solid black bars — traditional redaction style."}
+          </p>
+        </div>
+
+        {/* Submit Button */}
+        <button
+          className="btn-primary w-full text-base"
+          disabled={!file || state === "processing"}
+          onClick={handleSubmit}
+        >
+          {state === "processing" ? (
+            <span className="flex items-center justify-center gap-2">
+              <span className="spinner" />
+              Processing document...
+            </span>
+          ) : (
+            "🚀 Redact Document"
+          )}
+        </button>
+
+        {/* Progress */}
+        {state === "processing" && (
+          <div className="mt-4 animate-in">
+            <div className="progress-bar indeterminate">
+              <div className="fill" />
+            </div>
+            <p className="text-slate-500 text-xs mt-2 text-center">
+              Analyzing document with spaCy NER + Presidio... This may take 30-60 seconds.
+            </p>
+          </div>
+        )}
+
+        {/* Error */}
+        {error && (
+          <div className="mt-4 p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-sm animate-in">
+            ⚠️ {error}
+          </div>
+        )}
+      </div>
+
+      {/* ===== Results ===== */}
+      {state === "done" && result && (
+        <div className="w-full max-w-2xl mt-6 space-y-5 animate-in" style={{ animationDelay: "0.1s" }}>
+          {/* Stats Row */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="stat-card">
+              <div className="stat-value">{result.stats.total_entities}</div>
+              <div className="stat-label">Total Redacted</div>
+            </div>
+            <div className="stat-card">
+              <div className="stat-value">{result.stats.unique_entities}</div>
+              <div className="stat-label">Unique Entities</div>
+            </div>
+            <div className="stat-card">
+              <div className="stat-value">{result.stats.segments_processed.toLocaleString()}</div>
+              <div className="stat-label">Segments</div>
+            </div>
+            <div className="stat-card">
+              <div className="stat-value">{result.stats.definitions_extracted}</div>
+              <div className="stat-label">Definitions Parsed</div>
+            </div>
+          </div>
+
+          {/* Entity Type Breakdown */}
+          <div className="glass-card p-5">
+            <h3 className="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-3">
+              Entity Types Detected
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              {Object.entries(result.stats.by_type)
+                .sort(([, a], [, b]) => b - a)
+                .map(([type, count]) => (
+                  <span key={type} className={`type-badge ${type}`}>
+                    {type.replace("_", " ")}: {count}
+                  </span>
+                ))}
+            </div>
+          </div>
+
+          {/* Downloads */}
+          <div className="glass-card p-5">
+            <h3 className="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-3">
+              Downloads
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={`${API_BASE}${result.downloads.redacted}`}
+                className="btn-download"
+                download
+              >
+                📥 Redacted Document
+              </a>
+              <a
+                href={`${API_BASE}${result.downloads.entity_map}`}
+                className="btn-download"
+                download
+              >
+                📋 Entity Map (JSON)
+              </a>
+            </div>
+          </div>
+
+          {/* Entity Preview Table */}
+          {result.preview.length > 0 && (
+            <div className="glass-card p-5 overflow-x-auto">
+              <h3 className="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-3">
+                Entity Map Preview
+              </h3>
+              <table className="entity-table">
+                <thead>
+                  <tr>
+                    <th>Original</th>
+                    <th>Replacement</th>
+                    <th>Type</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {result.preview.map((entity, i) => (
+                    <tr key={i}>
+                      <td className="font-mono text-xs">{entity.original}</td>
+                      <td className="font-mono text-xs">
+                        {entity.replacement}
+                      </td>
+                      <td>
+                        <span className={`type-badge ${entity.type}`}>
+                          {entity.type}
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              {result.preview.length >= 20 && (
+                <p className="text-slate-600 text-xs mt-2 text-center">
+                  Showing first 20 entries. Full map available in the JSON download.
+                </p>
+              )}
+            </div>
+          )}
+
+          {/* Process Another */}
+          <button
+            className="w-full py-3 rounded-xl border border-white/5 text-slate-500 hover:text-slate-300 hover:border-white/10 transition-all text-sm cursor-pointer"
+            onClick={handleReset}
+          >
+            ↩ Process another document
+          </button>
+        </div>
+      )}
+
+      {/* ===== Footer ===== */}
+      <footer className="mt-auto pt-12 pb-6 text-center text-slate-600 text-xs">
+        <p>
+          Powered by{" "}
+          <span className="text-slate-400">spaCy</span> +{" "}
+          <span className="text-slate-400">Microsoft Presidio</span> +{" "}
+          <span className="text-slate-400">Faker</span>
+        </p>
+        <p className="mt-1">PII Redaction Tool — Scalar Assignment</p>
+      </footer>
+    </main>
+  );
+}

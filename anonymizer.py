@@ -210,5 +210,63 @@ class EntityMapper:
 
     @staticmethod
     def _normalize(text: str) -> str:
-        """Lowercase, strip, and collapse whitespace."""
-        return " ".join(text.strip().lower().split())
+        """Lowercase, strip, collapse whitespace, and remove footnote markers.
+
+        Ensures that "Kushal Subbayya Hegde*^&" normalizes to the same key
+        as "Kushal Subbayya Hegde", so the anonymizer produces consistent
+        fake names regardless of whether footnote markers are attached.
+        """
+        FOOTNOTE_CHARS = set("*^&†‡§#")
+        cleaned = text.strip()
+        # Strip trailing footnote markers
+        while cleaned and cleaned[-1] in FOOTNOTE_CHARS:
+            cleaned = cleaned[:-1]
+        # Strip leading footnote markers (rare but defensive)
+        while cleaned and cleaned[0] in FOOTNOTE_CHARS:
+            cleaned = cleaned[1:]
+        return " ".join(cleaned.strip().lower().split())
+
+
+class BlackoutMapper:
+    """
+    Replaces PII with solid black-bar characters (█████).
+
+    Unlike EntityMapper which generates realistic fakes, this mapper
+    produces traditional redaction bars matching the original text length.
+    Implements the same interface as EntityMapper so they're interchangeable.
+    """
+
+    def __init__(self, bar_char: str = "█"):
+        self.bar_char = bar_char
+        self.entity_map: Dict[str, Dict] = {}
+
+    def get_replacement(self, original_text: str, entity_type: str) -> str:
+        """Return a bar of █ characters matching the original text length."""
+        key = original_text.strip().lower()
+        replacement = self.bar_char * max(len(original_text.strip()), 3)
+
+        if key not in self.entity_map:
+            self.entity_map[key] = {
+                "type": entity_type,
+                "original": original_text.strip(),
+                "replacement": "[REDACTED]",
+            }
+
+        return replacement
+
+    def save_map(self, filepath: str) -> None:
+        """Save the entity map to a JSON file."""
+        os.makedirs(os.path.dirname(filepath), exist_ok=True)
+        with open(filepath, "w", encoding="utf-8") as f:
+            json.dump(self.entity_map, f, indent=2, ensure_ascii=False)
+
+    def get_stats(self) -> dict:
+        """Return summary statistics."""
+        by_type: Dict[str, int] = {}
+        for entry in self.entity_map.values():
+            t = entry["type"]
+            by_type[t] = by_type.get(t, 0) + 1
+        return {
+            "total_unique_entities": len(self.entity_map),
+            "by_type": by_type,
+        }

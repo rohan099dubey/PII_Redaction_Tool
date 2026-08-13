@@ -230,6 +230,27 @@ def _build_position_map(replacements: List[Tuple[int, int, str]]):
 
 
 # ---------------------------------------------------------------------------
+# Blackout formatting
+# ---------------------------------------------------------------------------
+
+def apply_blackout_formatting(segment: TextSegment, bar_char: str = "█") -> None:
+    """
+    Apply black font + black highlight to any run containing bar characters.
+
+    Call this AFTER apply_replacements() when in blackout mode.
+    Produces solid black bars in the output .docx that are visually
+    indistinguishable from traditional redaction.
+    """
+    from docx.shared import RGBColor
+    from docx.enum.text import WD_COLOR_INDEX
+
+    for mapping in segment.run_mappings:
+        if bar_char in mapping.run.text:
+            mapping.run.font.color.rgb = RGBColor(0, 0, 0)
+            mapping.run.font.highlight_color = WD_COLOR_INDEX.BLACK
+
+
+# ---------------------------------------------------------------------------
 # Saving
 # ---------------------------------------------------------------------------
 
