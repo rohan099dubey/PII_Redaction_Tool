@@ -1,0 +1,325 @@
+{
+  "aggregate": {
+    "true_positives": 63,
+    "false_positives": 33,
+    "false_negatives": 11,
+    "precision": 0.6562,
+    "recall": 0.8514,
+    "f1_score": 0.7412
+  },
+  "per_type": {
+    "PHONE_NUMBER": {
+      "true_positives": 7,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "PERSON": {
+      "true_positives": 18,
+      "false_positives": 11,
+      "false_negatives": 7,
+      "precision": 0.6207,
+      "recall": 0.72,
+      "f1_score": 0.6667
+    },
+    "EMAIL_ADDRESS": {
+      "true_positives": 21,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "URL": {
+      "true_positives": 8,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "ORGANIZATION": {
+      "true_positives": 8,
+      "false_positives": 11,
+      "false_negatives": 0,
+      "precision": 0.4211,
+      "recall": 1.0,
+      "f1_score": 0.5926
+    },
+    "IN_CIN": {
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "LOCATION": {
+      "true_positives": 0,
+      "false_positives": 11,
+      "false_negatives": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0
+    }
+  },
+  "false_positives": [
+    {
+      "text": "Village Birdewadi",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "1/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Kh"
+    },
+    {
+      "text": "Chakan Taluka - Khed",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": " Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Ma"
+    },
+    {
+      "text": "Pune",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "akan Taluka - Khed, Pune \u2013 410 501, Maharash"
+    },
+    {
+      "text": "Maharashtra",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "ed, Pune \u2013 410 501, Maharashtra, India;"
+    },
+    {
+      "text": "India",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "0 501, Maharashtra, India;"
+    },
+    {
+      "text": "Montreal Business Centre",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "fice: 201, Tower 2, Montreal Business Centre, Off Pallod Farms, "
+    },
+    {
+      "text": "Off Pallod Farms",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "al Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 "
+    },
+    {
+      "text": "Baner",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": ", Off Pallod Farms, Baner, Pune \u2013 411 045, Ma"
+    },
+    {
+      "text": "Pune",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "allod Farms, Baner, Pune \u2013 411 045, Maharash"
+    },
+    {
+      "text": "Maharashtra",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "er, Pune \u2013 411 045, Maharashtra, India;"
+    },
+    {
+      "text": "India",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "1 045, Maharashtra, India;"
+    },
+    {
+      "text": "Kushal Subbayya Hegde",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "Kushal Subbayya Hegde, Pushpa Kushal Hegd"
+    },
+    {
+      "text": "CFO",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "t, CEO, Amod Joshi, CFO, Sarthak Malvadkar,"
+    },
+    {
+      "text": "CS",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": " Sarthak Malvadkar, CS and Compliance Offi"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "Email: ksh.ipo@nuvama.com"
+    },
+    {
+      "text": "Siddharth Jadhav/ Tushar Gavankar",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "awade/ Pravin Teli/ Siddharth Jadhav/ Tushar Gavankar"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "Email: siddharth.jadhav@h"
+    },
+    {
+      "text": "5th Floor",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "163, 5th Floor, H.T.Parekh Marg Ba"
+    },
+    {
+      "text": "Mumbai",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "amation Churchgate, Mumbai \u2013 400020 Telephone:"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "Email: hitesh.ramani@citi"
+    },
+    {
+      "text": "Shanti Gopalkrishnan SEBI Registration No",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "com Contact Person: Shanti Gopalkrishnan SEBI Registration No.: INR000004058"
+    },
+    {
+      "text": "INR000004058",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "I Registration No.: INR000004058"
+    },
+    {
+      "text": "Company",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "ak Malvadkar is our Company Secretary and Compl"
+    },
+    {
+      "text": "Village Birdewadi",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": ". 11/3, 11/4, 11/5, Village Birdewadi"
+    },
+    {
+      "text": "Individual Promoters Kushal Subbayya Hegde",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "We are led by our Individual Promoters Kushal Subbayya Hegde, Pushpa Kushal Hegd"
+    },
+    {
+      "text": "This Red Herring Prospectus",
+      "type": "ORGANIZATION",
+      "score": 0.85,
+      "context": "This Red Herring Prospectus uses certain defini"
+    },
+    {
+      "text": "India",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "rring Prospectus to India are to the Republic"
+    },
+    {
+      "text": "the Republic of India",
+      "type": "LOCATION",
+      "score": 0.85,
+      "context": "tus to India are to the Republic of India and its territories"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": ": www.icicibank.com Email: cherag.gyara@icici"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "Email: manisha.shukla@hdf"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "Email: rm6.ifbpune@sbi.co"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "Email: ashishmp@federalba"
+    },
+    {
+      "text": "Email",
+      "type": "PERSON",
+      "score": 0.85,
+      "context": "ww.bajajfinance.com Email: anand.soni@bajajfi"
+    }
+  ],
+  "false_negatives": [
+    {
+      "text": "Sarthak Malvadkar",
+      "type": "PERSON",
+      "context": "Contact Person: Sarthak Malvadkar, Company Secretary a"
+    },
+    {
+      "text": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Maharashtra, India;",
+      "type": "LOCATION",
+      "context": "Registered Office: 11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Maharashtra, India;"
+    },
+    {
+      "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 045, Maharashtra, India;",
+      "type": "LOCATION",
+      "context": "Corporate Office: 201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 045, Maharashtra, India;"
+    },
+    {
+      "text": "Kushal Subbayya Hegde",
+      "type": "PERSON",
+      "context": "Kushal Subbayya Hegde, Pushpa Kushal Hegd"
+    },
+    {
+      "text": "Sachin Gawade",
+      "type": "PERSON",
+      "context": "Person: Eric Bacha/ Sachin Gawade/ Pravin Teli/ Siddh"
+    },
+    {
+      "text": "Siddharth Jadhav",
+      "type": "PERSON",
+      "context": "awade/ Pravin Teli/ Siddharth Jadhav/ Tushar Gavankar"
+    },
+    {
+      "text": "Tushar Gavankar",
+      "type": "PERSON",
+      "context": "/ Siddharth Jadhav/ Tushar Gavankar"
+    },
+    {
+      "text": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai \u2013 400020",
+      "type": "LOCATION",
+      "context": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai \u2013 400020 Telephone: 022-6805"
+    },
+    {
+      "text": "Shanti Gopalkrishnan",
+      "type": "PERSON",
+      "context": "com Contact Person: Shanti Gopalkrishnan SEBI Registration N"
+    },
+    {
+      "text": "Gat No. 11/3, 11/4, 11/5, Village Birdewadi",
+      "type": "LOCATION",
+      "context": " as set forth below: Gat No. 11/3, 11/4, 11/5, Village Birdewadi"
+    },
+    {
+      "text": "Kushal Subbayya Hegde",
+      "type": "PERSON",
+      "context": "ndividual Promoters Kushal Subbayya Hegde, Pushpa Kushal Hegd"
+    }
+  ]
+}
