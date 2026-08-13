@@ -54,8 +54,9 @@ os.makedirs(WORK_DIR, exist_ok=True)
 
 print("[API] Preloading spaCy model...")
 from pii_detector import create_analyzer
+from config import SPACY_MODEL
 _analyzer = create_analyzer()
-print("[API] Model loaded. Server ready.")
+print(f"[API] Model '{SPACY_MODEL}' loaded. Server ready.")
 
 
 # ---------------------------------------------------------------------------
@@ -65,7 +66,7 @@ print("[API] Model loaded. Server ready.")
 @app.get("/api/health")
 async def health():
     """Health check endpoint."""
-    return {"status": "ok", "model": "en_core_web_lg"}
+    return {"status": "ok", "model": SPACY_MODEL}
 
 
 @app.post("/api/redact")

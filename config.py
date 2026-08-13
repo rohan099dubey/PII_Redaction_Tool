@@ -22,7 +22,7 @@ ENTITY_MAP_FILE = os.path.join(OUTPUT_DIR, "entity_map.json")
 # spaCy Model
 # ---------------------------------------------------------------------------
 
-SPACY_MODEL = "en_core_web_lg"
+SPACY_MODEL = os.environ.get("SPACY_MODEL", "en_core_web_lg")
 
 # ---------------------------------------------------------------------------
 # PII Entity Types
