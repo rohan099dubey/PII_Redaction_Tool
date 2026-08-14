@@ -71,6 +71,8 @@ export default function Home() {
   const [apiUrl, setApiUrl] = useState<string>("");
   const fileInputRef = useRef<HTMLInputElement>(null);
 
+  const [showModal, setShowModal] = useState(false);
+
   // Resolve API URL on mount (client-side only)
   useEffect(() => {
     const base = getApiBase();
@@ -116,15 +118,19 @@ export default function Home() {
   const onDragLeave = useCallback(() => setDragOver(false), []);
 
   // ---- Submit ----
-  const handleSubmit = async () => {
+  const confirmSubmit = () => {
     if (!file) return;
+    setShowModal(true);
+  };
 
+  const executeSubmit = async () => {
+    setShowModal(false);
     setState("processing");
     setError("");
 
     try {
       const formData = new FormData();
-      formData.append("file", file);
+      formData.append("file", file!);
       formData.append("mode", mode);
 
       const res = await fetch(`${apiUrl}/api/redact`, {
@@ -158,7 +164,49 @@ export default function Home() {
   };
 
   return (
-    <main className="flex-1 flex flex-col items-center px-4 py-8 sm:py-14">
+    <main className="flex-1 flex flex-col items-center px-4 py-8 sm:py-14 relative">
+      {/* ===== Modal ===== */}
+      {showModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200">
+          <div className="bg-[#12121a] border border-white/10 rounded-2xl p-6 max-w-md w-full shadow-2xl relative animate-in zoom-in-95 duration-200">
+            <button 
+              onClick={() => setShowModal(false)}
+              className="absolute top-4 right-4 text-slate-400 hover:text-white transition-colors"
+            >
+              ✕
+            </button>
+            <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
+              <span className="text-amber-500">⚠️</span> Notice
+            </h2>
+            <div className="space-y-4 text-slate-300 text-sm">
+              <p>Before proceeding, please note the following:</p>
+              <ul className="list-disc pl-5 space-y-2">
+                <li>
+                  <strong className="text-white">Demonstration Purpose:</strong> This application is currently hosted to demonstrate the working of the PII Redaction Tool. It is not intended for general public or production use with highly sensitive, real-world data.
+                </li>
+                <li>
+                  <strong className="text-white">Hosting Limitations:</strong> Due to strict memory constraints on the free hosting tier, we are using a smaller, less resource-intensive language model. As a result, the accuracy of PII detection may be slightly lower than what is achievable with the full-sized model used in local development.
+                </li>
+              </ul>
+            </div>
+            <div className="mt-6 flex gap-3 justify-end">
+              <button 
+                onClick={() => setShowModal(false)}
+                className="px-4 py-2 rounded-lg border border-white/10 text-slate-300 hover:bg-white/5 transition-colors text-sm font-medium"
+              >
+                Cancel
+              </button>
+              <button 
+                onClick={executeSubmit}
+                className="btn-primary py-2 px-6 text-sm"
+              >
+                I Understand, Proceed
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* ===== Header ===== */}
       <header className="text-center mb-10 animate-in">
         <div className="flex items-center justify-center gap-3 mb-3">
@@ -249,7 +297,7 @@ export default function Home() {
         <button
           className="btn-primary w-full text-base"
           disabled={!file || state === "processing"}
-          onClick={handleSubmit}
+          onClick={confirmSubmit}
         >
           {state === "processing" ? (
             <span className="flex items-center justify-center gap-2">
